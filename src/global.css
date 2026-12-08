@@ -40,7 +40,7 @@
   font-weight: 800;
   font-display: swap;
 }
-/* 손글씨 — 카드 하단 "제철이의 한마디"에만. produce.json 사용 글자로 서브셋
+/* 손글씨 — 카드 하단 "제철달력의 한마디"에만. produce.json 사용 글자로 서브셋
    (npm run subset:fonts). 학교안심 받아쓰기 L, OFL. */
 @font-face {
   font-family: 'Hakgyoansim';

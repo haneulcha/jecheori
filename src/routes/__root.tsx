@@ -8,7 +8,7 @@ export const Route = createRootRoute({
     meta: [
       { charSet: 'utf-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      { title: '지금 담기 좋은 것' },
+      { title: '제철달력 — 지금 담기 좋은 것' },
     ],
     links: [{ rel: 'stylesheet', href: appCss }],
   }),
