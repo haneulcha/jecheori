@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "fetchedAt": "2026-12-08T08:07:47.149Z",
-  "surveyedOn": "2026-12-08",
+  "fetchedAt": "2026-12-09T08:07:48.719Z",
+  "surveyedOn": "2026-12-09",
   "entries": [
     {
       "itemName": "쌀",
@@ -14,13 +14,13 @@
           "unit": "kg"
         }
       },
-      "price": 63333,
+      "price": 63404,
       "baseline": {
-        "weekAgo": 63516,
-        "twoWeeksAgo": 63380,
-        "monthAgo": null,
-        "yearAgo": 62118,
-        "normalYear": 57322
+        "weekAgo": 63292,
+        "twoWeeksAgo": 63482,
+        "monthAgo": 63156,
+        "yearAgo": 62124,
+        "normalYear": 56340
       }
     },
     {
@@ -34,13 +34,13 @@
           "unit": "kg"
         }
       },
-      "price": 34376,
+      "price": 34506,
       "baseline": {
-        "weekAgo": 34684,
-        "twoWeeksAgo": 35282,
-        "monthAgo": null,
-        "yearAgo": 35112,
-        "normalYear": 32315
+        "weekAgo": 34294,
+        "twoWeeksAgo": 35562,
+        "monthAgo": 34885,
+        "yearAgo": 35104,
+        "normalYear": 31931
       }
     },
     {
@@ -54,13 +54,13 @@
           "unit": "kg"
         }
       },
-      "price": 5153,
+      "price": 5097,
       "baseline": {
-        "weekAgo": 5214,
-        "twoWeeksAgo": 5171,
-        "monthAgo": null,
-        "yearAgo": 5390,
-        "normalYear": 4376
+        "weekAgo": 5185,
+        "twoWeeksAgo": 5180,
+        "monthAgo": 4980,
+        "yearAgo": 5420,
+        "normalYear": 4670
       }
     },
     {
@@ -76,9 +76,9 @@
       },
       "price": 7788,
       "baseline": {
-        "weekAgo": 7809,
-        "twoWeeksAgo": 7870,
-        "monthAgo": null,
+        "weekAgo": 7785,
+        "twoWeeksAgo": 7886,
+        "monthAgo": 7698,
         "yearAgo": null,
         "normalYear": null
       }
@@ -94,11 +94,11 @@
           "unit": "kg"
         }
       },
-      "price": 5578,
+      "price": 5581,
       "baseline": {
         "weekAgo": 5707,
         "twoWeeksAgo": 5696,
-        "monthAgo": null,
+        "monthAgo": 5694,
         "yearAgo": null,
         "normalYear": null
       }
@@ -114,11 +114,11 @@
           "unit": "kg"
         }
       },
-      "price": 5003,
+      "price": 5010,
       "baseline": {
-        "weekAgo": 5044,
-        "twoWeeksAgo": 5053,
-        "monthAgo": null,
+        "weekAgo": 5036,
+        "twoWeeksAgo": 5039,
+        "monthAgo": 5063,
         "yearAgo": null,
         "normalYear": null
       }
@@ -134,13 +134,13 @@
           "unit": "g"
         }
       },
-      "price": 4888,
+      "price": 4890,
       "baseline": {
-        "weekAgo": 5062,
-        "twoWeeksAgo": 5058,
-        "monthAgo": null,
+        "weekAgo": 5041,
+        "twoWeeksAgo": 5056,
+        "monthAgo": 5057,
         "yearAgo": 5014,
-        "normalYear": 5153
+        "normalYear": 5219
       }
     },
     {
@@ -154,13 +154,13 @@
           "unit": "g"
         }
       },
-      "price": 12061,
+      "price": 11997,
       "baseline": {
-        "weekAgo": 13255,
+        "weekAgo": 13004,
         "twoWeeksAgo": 13302,
-        "monthAgo": null,
-        "yearAgo": 13136,
-        "normalYear": 9005
+        "monthAgo": 13460,
+        "yearAgo": 12976,
+        "normalYear": 10116
       }
     },
     {
@@ -178,9 +178,9 @@
       "baseline": {
         "weekAgo": 12281,
         "twoWeeksAgo": 12281,
-        "monthAgo": null,
-        "yearAgo": 11750,
-        "normalYear": 11816
+        "monthAgo": 12239,
+        "yearAgo": 11757,
+        "normalYear": 11593
       }
     },
     {
@@ -194,33 +194,13 @@
           "unit": "kg"
         }
       },
-      "price": 5031,
+      "price": 5051,
       "baseline": {
-        "weekAgo": 5008,
-        "twoWeeksAgo": 5074,
-        "monthAgo": null,
-        "yearAgo": 4751,
-        "normalYear": 5029
-      }
-    },
-    {
-      "itemName": "고구마",
-      "kindName": "밤(1kg)",
-      "rank": "중품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": null,
-      "baseline": {
-        "weekAgo": null,
-        "twoWeeksAgo": null,
-        "monthAgo": null,
-        "yearAgo": 4013,
-        "normalYear": 4229
+        "weekAgo": 4987,
+        "twoWeeksAgo": 5099,
+        "monthAgo": 4053,
+        "yearAgo": 4799,
+        "normalYear": 5002
       }
     },
     {
@@ -236,11 +216,11 @@
       },
       "price": 382,
       "baseline": {
-        "weekAgo": 352,
-        "twoWeeksAgo": 317,
-        "monthAgo": null,
-        "yearAgo": 405,
-        "normalYear": 385
+        "weekAgo": 351,
+        "twoWeeksAgo": 319,
+        "monthAgo": 337,
+        "yearAgo": 406,
+        "normalYear": 377
       }
     },
     {
@@ -258,9 +238,9 @@
       "baseline": {
         "weekAgo": 306,
         "twoWeeksAgo": 302,
-        "monthAgo": null,
+        "monthAgo": 296,
         "yearAgo": 316,
-        "normalYear": 312
+        "normalYear": 301
       }
     },
     {
@@ -274,13 +254,13 @@
           "unit": "포기"
         }
       },
-      "price": 2878,
+      "price": 2883,
       "baseline": {
-        "weekAgo": 2632,
-        "twoWeeksAgo": 2372,
-        "monthAgo": null,
-        "yearAgo": 4656,
-        "normalYear": 3684
+        "weekAgo": 2691,
+        "twoWeeksAgo": 2408,
+        "monthAgo": 2749,
+        "yearAgo": 4643,
+        "normalYear": 3988
       }
     },
     {
@@ -294,13 +274,13 @@
           "unit": "포기"
         }
       },
-      "price": 3803,
+      "price": 3794,
       "baseline": {
-        "weekAgo": 3966,
+        "weekAgo": 3973,
         "twoWeeksAgo": 4249,
-        "monthAgo": null,
-        "yearAgo": 4006,
-        "normalYear": 3662
+        "monthAgo": 4696,
+        "yearAgo": 4003,
+        "normalYear": 4067
       }
     },
     {
@@ -314,13 +294,13 @@
           "unit": "포기"
         }
       },
-      "price": 3063,
+      "price": 3057,
       "baseline": {
-        "weekAgo": 3225,
-        "twoWeeksAgo": 3222,
-        "monthAgo": null,
-        "yearAgo": 3110,
-        "normalYear": 3049
+        "weekAgo": 3223,
+        "twoWeeksAgo": 3105,
+        "monthAgo": 3410,
+        "yearAgo": 3118,
+        "normalYear": 3245
       }
     },
     {
@@ -334,13 +314,13 @@
           "unit": "g"
         }
       },
-      "price": 1126,
+      "price": 1104,
       "baseline": {
-        "weekAgo": 1082,
-        "twoWeeksAgo": 1109,
-        "monthAgo": null,
-        "yearAgo": 1032,
-        "normalYear": 802
+        "weekAgo": 1122,
+        "twoWeeksAgo": 1090,
+        "monthAgo": 872,
+        "yearAgo": 1038,
+        "normalYear": 860
       }
     },
     {
@@ -354,13 +334,13 @@
           "unit": "g"
         }
       },
-      "price": 1167,
+      "price": 1161,
       "baseline": {
-        "weekAgo": 1162,
-        "twoWeeksAgo": 1204,
-        "monthAgo": null,
-        "yearAgo": 1033,
-        "normalYear": 960
+        "weekAgo": 1161,
+        "twoWeeksAgo": 1209,
+        "monthAgo": 1040,
+        "yearAgo": 1018,
+        "normalYear": 952
       }
     },
     {
@@ -374,13 +354,13 @@
           "unit": "g"
         }
       },
-      "price": 1153,
+      "price": 1147,
       "baseline": {
-        "weekAgo": 1137,
-        "twoWeeksAgo": 1196,
-        "monthAgo": null,
-        "yearAgo": 1143,
-        "normalYear": 1025
+        "weekAgo": 1134,
+        "twoWeeksAgo": 1185,
+        "monthAgo": 1061,
+        "yearAgo": 1132,
+        "normalYear": 1036
       }
     },
     {
@@ -394,13 +374,13 @@
           "unit": "kg"
         }
       },
-      "price": 2794,
+      "price": 2819,
       "baseline": {
-        "weekAgo": 2644,
-        "twoWeeksAgo": 2512,
-        "monthAgo": null,
-        "yearAgo": 3495,
-        "normalYear": 3114
+        "weekAgo": 2685,
+        "twoWeeksAgo": 2522,
+        "monthAgo": 1875,
+        "yearAgo": 3509,
+        "normalYear": 3093
       }
     },
     {
@@ -414,13 +394,13 @@
           "unit": "kg"
         }
       },
-      "price": 3660,
+      "price": 3963,
       "baseline": {
-        "weekAgo": 3813,
-        "twoWeeksAgo": 3656,
-        "monthAgo": null,
-        "yearAgo": 7647,
-        "normalYear": 5274
+        "weekAgo": 3747,
+        "twoWeeksAgo": 3717,
+        "monthAgo": 3788,
+        "yearAgo": 8159,
+        "normalYear": 5157
       }
     },
     {
@@ -434,13 +414,13 @@
           "unit": "개"
         }
       },
-      "price": 21547,
+      "price": 21140,
       "baseline": {
-        "weekAgo": 21200,
+        "weekAgo": 21305,
         "twoWeeksAgo": 21045,
-        "monthAgo": null,
-        "yearAgo": 26800,
-        "normalYear": 23835
+        "monthAgo": 20017,
+        "yearAgo": 27056,
+        "normalYear": 25946
       }
     },
     {
@@ -454,13 +434,13 @@
           "unit": "개"
         }
       },
-      "price": 16604,
+      "price": 16923,
       "baseline": {
-        "weekAgo": 18336,
-        "twoWeeksAgo": 18575,
-        "monthAgo": null,
-        "yearAgo": 26015,
-        "normalYear": 22352
+        "weekAgo": 18414,
+        "twoWeeksAgo": 18574,
+        "monthAgo": 17300,
+        "yearAgo": 25942,
+        "normalYear": 23472
       }
     },
     {
@@ -474,13 +454,13 @@
           "unit": "개"
         }
       },
-      "price": 16473,
+      "price": 16532,
       "baseline": {
-        "weekAgo": 13790,
-        "twoWeeksAgo": 13767,
-        "monthAgo": null,
-        "yearAgo": 13972,
-        "normalYear": 13556
+        "weekAgo": 13743,
+        "twoWeeksAgo": 13748,
+        "monthAgo": 10805,
+        "yearAgo": 13895,
+        "normalYear": 14604
       }
     },
     {
@@ -494,13 +474,13 @@
           "unit": "개"
         }
       },
-      "price": 13287,
+      "price": 13584,
       "baseline": {
-        "weekAgo": 10634,
-        "twoWeeksAgo": 10447,
-        "monthAgo": null,
-        "yearAgo": 12515,
-        "normalYear": 11198
+        "weekAgo": 10830,
+        "twoWeeksAgo": 10485,
+        "monthAgo": 8422,
+        "yearAgo": 12579,
+        "normalYear": 12304
       }
     },
     {
@@ -514,13 +494,13 @@
           "unit": "개"
         }
       },
-      "price": 16580,
+      "price": 16804,
       "baseline": {
-        "weekAgo": 16188,
-        "twoWeeksAgo": 15460,
-        "monthAgo": null,
-        "yearAgo": 15827,
-        "normalYear": 13984
+        "weekAgo": 16364,
+        "twoWeeksAgo": 15212,
+        "monthAgo": 10996,
+        "yearAgo": 15849,
+        "normalYear": 15503
       }
     },
     {
@@ -534,13 +514,13 @@
           "unit": "개"
         }
       },
-      "price": 1770,
+      "price": 1858,
       "baseline": {
-        "weekAgo": 1698,
-        "twoWeeksAgo": 1495,
-        "monthAgo": null,
-        "yearAgo": 1595,
-        "normalYear": 1552
+        "weekAgo": 1711,
+        "twoWeeksAgo": 1498,
+        "monthAgo": 1698,
+        "yearAgo": 1617,
+        "normalYear": 1679
       }
     },
     {
@@ -554,13 +534,13 @@
           "unit": "개"
         }
       },
-      "price": 2471,
+      "price": 2445,
       "baseline": {
         "weekAgo": 2526,
-        "twoWeeksAgo": 2412,
-        "monthAgo": null,
-        "yearAgo": 1760,
-        "normalYear": 2008
+        "twoWeeksAgo": 2459,
+        "monthAgo": 1727,
+        "yearAgo": 1783,
+        "normalYear": 1992
       }
     },
     {
@@ -574,13 +554,13 @@
           "unit": "kg"
         }
       },
-      "price": 4793,
+      "price": 4667,
       "baseline": {
-        "weekAgo": 4099,
-        "twoWeeksAgo": 4125,
-        "monthAgo": null,
-        "yearAgo": 6118,
-        "normalYear": 5663
+        "weekAgo": 4157,
+        "twoWeeksAgo": 4138,
+        "monthAgo": 4434,
+        "yearAgo": 6062,
+        "normalYear": 6430
       }
     },
     {
@@ -594,13 +574,13 @@
           "unit": "g"
         }
       },
-      "price": 11738,
+      "price": 11031,
       "baseline": {
-        "weekAgo": 14909,
-        "twoWeeksAgo": 15948,
+        "weekAgo": 14448,
+        "twoWeeksAgo": 15604,
         "monthAgo": null,
-        "yearAgo": 14324,
-        "normalYear": 12381
+        "yearAgo": 13825,
+        "normalYear": 12949
       }
     },
     {
@@ -614,13 +594,13 @@
           "unit": "g"
         }
       },
-      "price": 10556,
+      "price": 9695,
       "baseline": {
-        "weekAgo": 13642,
-        "twoWeeksAgo": 14744,
+        "weekAgo": 13509,
+        "twoWeeksAgo": 13409,
         "monthAgo": null,
-        "yearAgo": 10933,
-        "normalYear": 10687
+        "yearAgo": 10621,
+        "normalYear": 10770
       }
     },
     {
@@ -634,13 +614,13 @@
           "unit": "개"
         }
       },
-      "price": 1996,
+      "price": 2010,
       "baseline": {
-        "weekAgo": 1894,
-        "twoWeeksAgo": 1846,
-        "monthAgo": null,
-        "yearAgo": 2542,
-        "normalYear": 2007
+        "weekAgo": 1873,
+        "twoWeeksAgo": 1844,
+        "monthAgo": 1796,
+        "yearAgo": 2534,
+        "normalYear": 2614
       }
     },
     {
@@ -656,11 +636,11 @@
       },
       "price": 1632,
       "baseline": {
-        "weekAgo": 1673,
+        "weekAgo": 1605,
         "twoWeeksAgo": 1677,
         "monthAgo": null,
-        "yearAgo": 1956,
-        "normalYear": 1523
+        "yearAgo": 1984,
+        "normalYear": 2001
       }
     },
     {
@@ -674,13 +654,13 @@
           "unit": "kg"
         }
       },
-      "price": 4348,
+      "price": 4383,
       "baseline": {
-        "weekAgo": 4611,
-        "twoWeeksAgo": 4611,
-        "monthAgo": null,
-        "yearAgo": 2997,
-        "normalYear": 3721
+        "weekAgo": 4610,
+        "twoWeeksAgo": 4597,
+        "monthAgo": 4705,
+        "yearAgo": 3078,
+        "normalYear": 4535
       }
     },
     {
@@ -696,11 +676,11 @@
       },
       "price": 3998,
       "baseline": {
-        "weekAgo": 4028,
-        "twoWeeksAgo": 3859,
-        "monthAgo": null,
+        "weekAgo": 4100,
+        "twoWeeksAgo": 3876,
+        "monthAgo": 3558,
         "yearAgo": null,
-        "normalYear": 3320
+        "normalYear": 3782
       }
     },
     {
@@ -714,13 +694,13 @@
           "unit": "kg"
         }
       },
-      "price": 2926,
+      "price": 2927,
       "baseline": {
-        "weekAgo": 2884,
-        "twoWeeksAgo": 2900,
-        "monthAgo": null,
-        "yearAgo": 4008,
-        "normalYear": 3810
+        "weekAgo": 2874,
+        "twoWeeksAgo": 2907,
+        "monthAgo": 2237,
+        "yearAgo": 4028,
+        "normalYear": 3485
       }
     },
     {
@@ -736,11 +716,11 @@
       },
       "price": 17187,
       "baseline": {
-        "weekAgo": 16908,
-        "twoWeeksAgo": 16263,
-        "monthAgo": null,
+        "weekAgo": 16979,
+        "twoWeeksAgo": 16361,
+        "monthAgo": 17288,
         "yearAgo": 17020,
-        "normalYear": 16464
+        "normalYear": 16569
       }
     },
     {
@@ -754,13 +734,13 @@
           "unit": "g"
         }
       },
-      "price": 1571,
+      "price": 1568,
       "baseline": {
-        "weekAgo": 1657,
-        "twoWeeksAgo": 1707,
-        "monthAgo": null,
-        "yearAgo": 1493,
-        "normalYear": 1273
+        "weekAgo": 1655,
+        "twoWeeksAgo": 1678,
+        "monthAgo": 1688,
+        "yearAgo": 1487,
+        "normalYear": 1308
       }
     },
     {
@@ -774,13 +754,13 @@
           "unit": "g"
         }
       },
-      "price": 1352,
+      "price": 1358,
       "baseline": {
-        "weekAgo": 1562,
-        "twoWeeksAgo": 1592,
-        "monthAgo": null,
-        "yearAgo": 1509,
-        "normalYear": 1259
+        "weekAgo": 1542,
+        "twoWeeksAgo": 1597,
+        "monthAgo": 1424,
+        "yearAgo": 1502,
+        "normalYear": 1282
       }
     },
     {
@@ -794,13 +774,13 @@
           "unit": "g"
         }
       },
-      "price": 1219,
+      "price": 1237,
       "baseline": {
-        "weekAgo": 1213,
-        "twoWeeksAgo": 1173,
-        "monthAgo": null,
-        "yearAgo": 1275,
-        "normalYear": 1067
+        "weekAgo": 1214,
+        "twoWeeksAgo": 1184,
+        "monthAgo": 1107,
+        "yearAgo": 1272,
+        "normalYear": 1114
       }
     },
     {
@@ -814,13 +794,13 @@
           "unit": "g"
         }
       },
-      "price": 1094,
+      "price": 1095,
       "baseline": {
-        "weekAgo": 1078,
-        "twoWeeksAgo": 921,
-        "monthAgo": null,
-        "yearAgo": 1102,
-        "normalYear": 996
+        "weekAgo": 1093,
+        "twoWeeksAgo": 926,
+        "monthAgo": 953,
+        "yearAgo": 1105,
+        "normalYear": 1035
       }
     },
     {
@@ -834,13 +814,13 @@
           "unit": "g"
         }
       },
-      "price": 2039,
+      "price": 2040,
       "baseline": {
-        "weekAgo": 1981,
+        "weekAgo": 1977,
         "twoWeeksAgo": 2008,
-        "monthAgo": null,
-        "yearAgo": 3298,
-        "normalYear": 2102
+        "monthAgo": 1908,
+        "yearAgo": 3304,
+        "normalYear": 2417
       }
     },
     {
@@ -854,13 +834,13 @@
           "unit": "kg"
         }
       },
-      "price": 2413,
+      "price": 2469,
       "baseline": {
-        "weekAgo": 2100,
-        "twoWeeksAgo": 1781,
-        "monthAgo": null,
-        "yearAgo": 2130,
-        "normalYear": 2390
+        "weekAgo": 2217,
+        "twoWeeksAgo": 1864,
+        "monthAgo": 1969,
+        "yearAgo": 2187,
+        "normalYear": 2319
       }
     },
     {
@@ -874,13 +854,13 @@
           "unit": "kg"
         }
       },
-      "price": 2830,
+      "price": 2858,
       "baseline": {
-        "weekAgo": 2726,
-        "twoWeeksAgo": 2487,
-        "monthAgo": null,
-        "yearAgo": 3237,
-        "normalYear": 3384
+        "weekAgo": 2761,
+        "twoWeeksAgo": 2544,
+        "monthAgo": 2597,
+        "yearAgo": 3352,
+        "normalYear": 3466
       }
     },
     {
@@ -894,13 +874,13 @@
           "unit": "kg"
         }
       },
-      "price": 5607,
+      "price": 5697,
       "baseline": {
-        "weekAgo": 5151,
-        "twoWeeksAgo": 4149,
-        "monthAgo": null,
-        "yearAgo": 7829,
-        "normalYear": 7113
+        "weekAgo": 5250,
+        "twoWeeksAgo": 4176,
+        "monthAgo": 4849,
+        "yearAgo": 7944,
+        "normalYear": 7738
       }
     },
     {
@@ -914,13 +894,13 @@
           "unit": "kg"
         }
       },
-      "price": 10951,
+      "price": 11316,
       "baseline": {
-        "weekAgo": 9323,
-        "twoWeeksAgo": 9230,
-        "monthAgo": null,
-        "yearAgo": 13388,
-        "normalYear": 11721
+        "weekAgo": 9704,
+        "twoWeeksAgo": 9345,
+        "monthAgo": 10230,
+        "yearAgo": 13366,
+        "normalYear": 10974
       }
     },
     {
@@ -934,13 +914,13 @@
           "unit": "kg"
         }
       },
-      "price": 30550,
+      "price": 30628,
       "baseline": {
-        "weekAgo": 30290,
+        "weekAgo": 30096,
         "twoWeeksAgo": 30372,
-        "monthAgo": null,
+        "monthAgo": 29708,
         "yearAgo": 28488,
-        "normalYear": 30546
+        "normalYear": 30132
       }
     },
     {
@@ -958,9 +938,9 @@
       "baseline": {
         "weekAgo": 13573,
         "twoWeeksAgo": 13573,
-        "monthAgo": null,
+        "monthAgo": 13658,
         "yearAgo": 13432,
-        "normalYear": 12858
+        "normalYear": 12866
       }
     },
     {
@@ -974,11 +954,11 @@
           "unit": "개"
         }
       },
-      "price": 2920,
+      "price": 2935,
       "baseline": {
-        "weekAgo": 3252,
-        "twoWeeksAgo": 3447,
-        "monthAgo": null,
+        "weekAgo": 3220,
+        "twoWeeksAgo": 3369,
+        "monthAgo": 2649,
         "yearAgo": null,
         "normalYear": null
       }
@@ -994,13 +974,13 @@
           "unit": "g"
         }
       },
-      "price": 2000,
+      "price": 2015,
       "baseline": {
-        "weekAgo": 1892,
-        "twoWeeksAgo": 1869,
-        "monthAgo": null,
-        "yearAgo": 1730,
-        "normalYear": 1553
+        "weekAgo": 1878,
+        "twoWeeksAgo": 1885,
+        "monthAgo": 1649,
+        "yearAgo": 1765,
+        "normalYear": 1610
       }
     },
     {
@@ -1014,13 +994,13 @@
           "unit": "g"
         }
       },
-      "price": 1414,
+      "price": 1409,
       "baseline": {
-        "weekAgo": 1400,
-        "twoWeeksAgo": 1480,
-        "monthAgo": null,
-        "yearAgo": 1431,
-        "normalYear": 1191
+        "weekAgo": 1384,
+        "twoWeeksAgo": 1483,
+        "monthAgo": 1435,
+        "yearAgo": 1428,
+        "normalYear": 1221
       }
     },
     {
@@ -1034,11 +1014,11 @@
           "unit": "g"
         }
       },
-      "price": 1073,
+      "price": 1109,
       "baseline": {
-        "weekAgo": 934,
-        "twoWeeksAgo": 770,
-        "monthAgo": null,
+        "weekAgo": 950,
+        "twoWeeksAgo": 771,
+        "monthAgo": 725,
         "yearAgo": null,
         "normalYear": null
       }
@@ -1054,13 +1034,13 @@
           "unit": "g"
         }
       },
-      "price": 1711,
+      "price": 1712,
       "baseline": {
-        "weekAgo": 1604,
-        "twoWeeksAgo": 1350,
-        "monthAgo": null,
-        "yearAgo": 1305,
-        "normalYear": 1130
+        "weekAgo": 1611,
+        "twoWeeksAgo": 1372,
+        "monthAgo": 1383,
+        "yearAgo": 1295,
+        "normalYear": 1211
       }
     },
     {
@@ -1074,13 +1054,13 @@
           "unit": "개"
         }
       },
-      "price": 1246,
+      "price": 1262,
       "baseline": {
-        "weekAgo": 1281,
-        "twoWeeksAgo": 1223,
-        "monthAgo": null,
-        "yearAgo": 1664,
-        "normalYear": 1441
+        "weekAgo": 1279,
+        "twoWeeksAgo": 1221,
+        "monthAgo": 1392,
+        "yearAgo": 1666,
+        "normalYear": 1554
       }
     },
     {
@@ -1094,13 +1074,13 @@
           "unit": "개"
         }
       },
-      "price": 1171,
+      "price": 1158,
       "baseline": {
         "weekAgo": null,
         "twoWeeksAgo": null,
-        "monthAgo": null,
-        "yearAgo": 1471,
-        "normalYear": 1192
+        "monthAgo": 1295,
+        "yearAgo": 1478,
+        "normalYear": 1286
       }
     },
     {
@@ -1114,13 +1094,13 @@
           "unit": "개"
         }
       },
-      "price": 11857,
+      "price": 11874,
       "baseline": {
-        "weekAgo": 11700,
-        "twoWeeksAgo": 11316,
-        "monthAgo": null,
-        "yearAgo": 11030,
-        "normalYear": 12174
+        "weekAgo": 11715,
+        "twoWeeksAgo": 11377,
+        "monthAgo": 9729,
+        "yearAgo": 11150,
+        "normalYear": 12894
       }
     },
     {
@@ -1134,13 +1114,13 @@
           "unit": "kg"
         }
       },
-      "price": 11431,
+      "price": 11435,
       "baseline": {
-        "weekAgo": 11910,
-        "twoWeeksAgo": 11921,
-        "monthAgo": null,
-        "yearAgo": 11407,
-        "normalYear": 11412
+        "weekAgo": 11864,
+        "twoWeeksAgo": 12087,
+        "monthAgo": 11978,
+        "yearAgo": 11412,
+        "normalYear": 11443
       }
     },
     {
@@ -1156,11 +1136,11 @@
       },
       "price": 9287,
       "baseline": {
-        "weekAgo": 8842,
+        "weekAgo": 8886,
         "twoWeeksAgo": 8710,
-        "monthAgo": null,
-        "yearAgo": 9088,
-        "normalYear": 8810
+        "monthAgo": 8519,
+        "yearAgo": 9098,
+        "normalYear": 8875
       }
     },
     {
@@ -1174,13 +1154,13 @@
           "unit": "포기"
         }
       },
-      "price": 2552,
+      "price": 2523,
       "baseline": {
-        "weekAgo": 2844,
-        "twoWeeksAgo": 2788,
-        "monthAgo": null,
-        "yearAgo": 2916,
-        "normalYear": 2998
+        "weekAgo": 2829,
+        "twoWeeksAgo": 2757,
+        "monthAgo": 2422,
+        "yearAgo": 2906,
+        "normalYear": 2839
       }
     },
     {
@@ -1194,13 +1174,13 @@
           "unit": "포기"
         }
       },
-      "price": 1745,
+      "price": 1693,
       "baseline": {
-        "weekAgo": 1748,
-        "twoWeeksAgo": 1763,
-        "monthAgo": null,
-        "yearAgo": 1756,
-        "normalYear": 1756
+        "weekAgo": 1776,
+        "twoWeeksAgo": 1701,
+        "monthAgo": 1919,
+        "yearAgo": 1747,
+        "normalYear": 1730
       }
     },
     {
@@ -1214,13 +1194,13 @@
           "unit": "개"
         }
       },
-      "price": 1974,
+      "price": 1904,
       "baseline": {
-        "weekAgo": 2171,
-        "twoWeeksAgo": 2264,
-        "monthAgo": null,
-        "yearAgo": 3089,
-        "normalYear": 2564
+        "weekAgo": 2138,
+        "twoWeeksAgo": 2237,
+        "monthAgo": 2298,
+        "yearAgo": 3136,
+        "normalYear": 2854
       }
     },
     {
@@ -1234,13 +1214,13 @@
           "unit": "kg"
         }
       },
-      "price": 6294,
+      "price": 6303,
       "baseline": {
-        "weekAgo": 6671,
-        "twoWeeksAgo": 7239,
-        "monthAgo": null,
-        "yearAgo": 9791,
-        "normalYear": 8762
+        "weekAgo": 6621,
+        "twoWeeksAgo": 7177,
+        "monthAgo": 6644,
+        "yearAgo": 9715,
+        "normalYear": 9178
       }
     },
     {
@@ -1254,13 +1234,13 @@
           "unit": "개"
         }
       },
-      "price": 19378,
+      "price": 19529,
       "baseline": {
-        "weekAgo": 18202,
-        "twoWeeksAgo": 17208,
-        "monthAgo": null,
-        "yearAgo": 28409,
-        "normalYear": 26522
+        "weekAgo": 18152,
+        "twoWeeksAgo": 17270,
+        "monthAgo": 19716,
+        "yearAgo": 28238,
+        "normalYear": 26006
       }
     },
     {
@@ -1274,13 +1254,13 @@
           "unit": "개"
         }
       },
-      "price": 14181,
+      "price": 14152,
       "baseline": {
-        "weekAgo": 14295,
-        "twoWeeksAgo": 13570,
-        "monthAgo": null,
-        "yearAgo": 20113,
-        "normalYear": 18513
+        "weekAgo": 14254,
+        "twoWeeksAgo": 13514,
+        "monthAgo": 16015,
+        "yearAgo": 19962,
+        "normalYear": 18046
       }
     },
     {
@@ -1296,9 +1276,9 @@
       },
       "price": null,
       "baseline": {
-        "weekAgo": 22458,
-        "twoWeeksAgo": 23663,
-        "monthAgo": null,
+        "weekAgo": 22269,
+        "twoWeeksAgo": 23465,
+        "monthAgo": 23946,
         "yearAgo": null,
         "normalYear": null
       }
@@ -1316,9 +1296,9 @@
       },
       "price": null,
       "baseline": {
-        "weekAgo": 18378,
-        "twoWeeksAgo": 18770,
-        "monthAgo": null,
+        "weekAgo": 18111,
+        "twoWeeksAgo": 18795,
+        "monthAgo": 17652,
         "yearAgo": null,
         "normalYear": null
       }
@@ -1334,11 +1314,11 @@
           "unit": "개"
         }
       },
-      "price": 17600,
+      "price": 17718,
       "baseline": {
         "weekAgo": 17174,
-        "twoWeeksAgo": 17203,
-        "monthAgo": null,
+        "twoWeeksAgo": 17253,
+        "monthAgo": 19139,
         "yearAgo": null,
         "normalYear": null
       }
@@ -1354,11 +1334,11 @@
           "unit": "개"
         }
       },
-      "price": 13347,
+      "price": 13234,
       "baseline": {
-        "weekAgo": 13655,
-        "twoWeeksAgo": 13461,
-        "monthAgo": null,
+        "weekAgo": 13549,
+        "twoWeeksAgo": 13803,
+        "monthAgo": 13112,
         "yearAgo": null,
         "normalYear": null
       }
@@ -1374,13 +1354,13 @@
           "unit": "개"
         }
       },
-      "price": 28271,
+      "price": 27770,
       "baseline": {
-        "weekAgo": 28083,
-        "twoWeeksAgo": 27251,
-        "monthAgo": null,
-        "yearAgo": 29659,
-        "normalYear": 30963
+        "weekAgo": 28050,
+        "twoWeeksAgo": 27392,
+        "monthAgo": 24654,
+        "yearAgo": 29480,
+        "normalYear": 32011
       }
     },
     {
@@ -1394,13 +1374,13 @@
           "unit": "개"
         }
       },
-      "price": 21043,
+      "price": 21366,
       "baseline": {
-        "weekAgo": 20229,
-        "twoWeeksAgo": 19320,
-        "monthAgo": null,
-        "yearAgo": 23766,
-        "normalYear": 24049
+        "weekAgo": 20182,
+        "twoWeeksAgo": 19434,
+        "monthAgo": 18647,
+        "yearAgo": 23671,
+        "normalYear": 25525
       }
     },
     {
@@ -1414,13 +1394,13 @@
           "unit": "kg"
         }
       },
-      "price": 12621,
+      "price": 12662,
       "baseline": {
-        "weekAgo": 10969,
-        "twoWeeksAgo": 10909,
-        "monthAgo": null,
-        "yearAgo": 12450,
-        "normalYear": 20503
+        "weekAgo": 10995,
+        "twoWeeksAgo": 10901,
+        "monthAgo": 10207,
+        "yearAgo": 12667,
+        "normalYear": 19219
       }
     },
     {
@@ -1434,13 +1414,13 @@
           "unit": "개"
         }
       },
-      "price": 3556,
+      "price": 3510,
       "baseline": {
-        "weekAgo": 3642,
-        "twoWeeksAgo": 3634,
-        "monthAgo": null,
-        "yearAgo": 4576,
-        "normalYear": 3565
+        "weekAgo": 3643,
+        "twoWeeksAgo": 3650,
+        "monthAgo": 3497,
+        "yearAgo": 4670,
+        "normalYear": 3797
       }
     },
     {
@@ -1454,13 +1434,13 @@
           "unit": "개"
         }
       },
-      "price": 2785,
+      "price": 2739,
       "baseline": {
-        "weekAgo": 2873,
-        "twoWeeksAgo": 2861,
-        "monthAgo": null,
-        "yearAgo": 3714,
-        "normalYear": 2970
+        "weekAgo": 2894,
+        "twoWeeksAgo": 2917,
+        "monthAgo": 2813,
+        "yearAgo": 3756,
+        "normalYear": 3179
       }
     },
     {
@@ -1474,13 +1454,13 @@
           "unit": "개"
         }
       },
-      "price": 6677,
+      "price": 6743,
       "baseline": {
         "weekAgo": 6149,
-        "twoWeeksAgo": 5671,
-        "monthAgo": null,
-        "yearAgo": 6731,
-        "normalYear": 7029
+        "twoWeeksAgo": 5797,
+        "monthAgo": 6158,
+        "yearAgo": 6708,
+        "normalYear": 6625
       }
     },
     {
@@ -1494,13 +1474,13 @@
           "unit": "개"
         }
       },
-      "price": 4822,
+      "price": 4863,
       "baseline": {
-        "weekAgo": 4810,
-        "twoWeeksAgo": 4168,
-        "monthAgo": null,
-        "yearAgo": 4861,
-        "normalYear": 5229
+        "weekAgo": 4963,
+        "twoWeeksAgo": 4198,
+        "monthAgo": 4478,
+        "yearAgo": 4899,
+        "normalYear": 4869
       }
     },
     {
@@ -1514,13 +1494,13 @@
           "unit": "g"
         }
       },
-      "price": 330,
+      "price": 331,
       "baseline": {
-        "weekAgo": 318,
-        "twoWeeksAgo": 314,
-        "monthAgo": null,
-        "yearAgo": 331,
-        "normalYear": 320
+        "weekAgo": 321,
+        "twoWeeksAgo": 313,
+        "monthAgo": 285,
+        "yearAgo": 332,
+        "normalYear": 311
       }
     },
     {
@@ -1534,13 +1514,13 @@
           "unit": "g"
         }
       },
-      "price": 277,
+      "price": 276,
       "baseline": {
         "weekAgo": 277,
-        "twoWeeksAgo": 270,
-        "monthAgo": null,
-        "yearAgo": 257,
-        "normalYear": 272
+        "twoWeeksAgo": 274,
+        "monthAgo": 257,
+        "yearAgo": 255,
+        "normalYear": 256
       }
     },
     {
@@ -1554,13 +1534,13 @@
           "unit": "개"
         }
       },
-      "price": 7306,
+      "price": 7272,
       "baseline": {
         "weekAgo": 7405,
-        "twoWeeksAgo": 7389,
-        "monthAgo": null,
-        "yearAgo": 7931,
-        "normalYear": 7414
+        "twoWeeksAgo": 7383,
+        "monthAgo": 7503,
+        "yearAgo": 7938,
+        "normalYear": 6844
       }
     },
     {
@@ -1577,10 +1557,10 @@
       "price": 6095,
       "baseline": {
         "weekAgo": 6100,
-        "twoWeeksAgo": 6051,
-        "monthAgo": null,
+        "twoWeeksAgo": 6055,
+        "monthAgo": 6079,
         "yearAgo": 6372,
-        "normalYear": 5788
+        "normalYear": 5518
       }
     },
     {
@@ -1596,11 +1576,11 @@
       },
       "price": null,
       "baseline": {
-        "weekAgo": 12941,
+        "weekAgo": 13041,
         "twoWeeksAgo": 12423,
-        "monthAgo": null,
+        "monthAgo": 11970,
         "yearAgo": null,
-        "normalYear": 12691
+        "normalYear": null
       }
     },
     {
@@ -1617,10 +1597,10 @@
       "price": 10286,
       "baseline": {
         "weekAgo": 10202,
-        "twoWeeksAgo": 9134,
-        "monthAgo": null,
-        "yearAgo": 9454,
-        "normalYear": 9982
+        "twoWeeksAgo": 8632,
+        "monthAgo": 9107,
+        "yearAgo": 9339,
+        "normalYear": 10326
       }
     },
     {
@@ -1634,13 +1614,13 @@
           "unit": "개"
         }
       },
-      "price": 8473,
+      "price": 8137,
       "baseline": {
-        "weekAgo": 8570,
-        "twoWeeksAgo": 6577,
-        "monthAgo": null,
-        "yearAgo": 7274,
-        "normalYear": 8078
+        "weekAgo": 8641,
+        "twoWeeksAgo": 7034,
+        "monthAgo": 7673,
+        "yearAgo": 7317,
+        "normalYear": 8549
       }
     },
     {
@@ -1654,13 +1634,13 @@
           "unit": "개"
         }
       },
-      "price": 6046,
+      "price": 6060,
       "baseline": {
-        "weekAgo": 5920,
-        "twoWeeksAgo": 5477,
-        "monthAgo": null,
+        "weekAgo": 6044,
+        "twoWeeksAgo": 5623,
+        "monthAgo": 4711,
         "yearAgo": 6893,
-        "normalYear": 5831
+        "normalYear": 5873
       }
     },
     {
@@ -1676,9 +1656,9 @@
       },
       "price": 11960,
       "baseline": {
-        "weekAgo": 12131,
-        "twoWeeksAgo": 10331,
-        "monthAgo": null,
+        "weekAgo": 12064,
+        "twoWeeksAgo": 10439,
+        "monthAgo": 11710,
         "yearAgo": null,
         "normalYear": null
       }
@@ -1694,13 +1674,13 @@
           "unit": "개"
         }
       },
-      "price": 1843,
+      "price": 1817,
       "baseline": {
-        "weekAgo": 1782,
-        "twoWeeksAgo": 1969,
-        "monthAgo": null,
-        "yearAgo": 1944,
-        "normalYear": 1925
+        "weekAgo": 1749,
+        "twoWeeksAgo": 1982,
+        "monthAgo": 1774,
+        "yearAgo": 1950,
+        "normalYear": 2043
       }
     },
     {
@@ -1714,11 +1694,11 @@
           "unit": "개"
         }
       },
-      "price": 14724,
+      "price": 14866,
       "baseline": {
-        "weekAgo": 14728,
-        "twoWeeksAgo": 14712,
-        "monthAgo": null,
+        "weekAgo": 14824,
+        "twoWeeksAgo": 14973,
+        "monthAgo": 14347,
         "yearAgo": null,
         "normalYear": null
       }
@@ -1737,8 +1717,8 @@
       "price": null,
       "baseline": {
         "weekAgo": 13240,
-        "twoWeeksAgo": 13107,
-        "monthAgo": null,
+        "twoWeeksAgo": 13346,
+        "monthAgo": 10584,
         "yearAgo": null,
         "normalYear": null
       }
@@ -1754,13 +1734,13 @@
           "unit": "g"
         }
       },
-      "price": 18975,
+      "price": 18957,
       "baseline": {
-        "weekAgo": 20080,
-        "twoWeeksAgo": 20032,
-        "monthAgo": 19108,
-        "yearAgo": 15871,
-        "normalYear": 14946
+        "weekAgo": 20084,
+        "twoWeeksAgo": 20206,
+        "monthAgo": 19124,
+        "yearAgo": 15818,
+        "normalYear": 14936
       }
     },
     {
@@ -1774,13 +1754,13 @@
           "unit": "g"
         }
       },
-      "price": 17939,
+      "price": 17853,
       "baseline": {
-        "weekAgo": 18024,
-        "twoWeeksAgo": 16980,
-        "monthAgo": 17013,
-        "yearAgo": 13726,
-        "normalYear": 13784
+        "weekAgo": 17981,
+        "twoWeeksAgo": 16991,
+        "monthAgo": 17084,
+        "yearAgo": 13689,
+        "normalYear": 13803
       }
     },
     {
@@ -1794,13 +1774,13 @@
           "unit": "g"
         }
       },
-      "price": 15526,
+      "price": 15527,
       "baseline": {
-        "weekAgo": 16451,
-        "twoWeeksAgo": 16532,
-        "monthAgo": 16733,
-        "yearAgo": 13571,
-        "normalYear": 12762
+        "weekAgo": 16470,
+        "twoWeeksAgo": 16466,
+        "monthAgo": 16678,
+        "yearAgo": 13486,
+        "normalYear": 12873
       }
     },
     {
@@ -1814,13 +1794,13 @@
           "unit": "g"
         }
       },
-      "price": 15448,
+      "price": 15464,
       "baseline": {
-        "weekAgo": 16594,
-        "twoWeeksAgo": 16697,
-        "monthAgo": 15645,
-        "yearAgo": 13018,
-        "normalYear": 13168
+        "weekAgo": 16602,
+        "twoWeeksAgo": 16714,
+        "monthAgo": 15696,
+        "yearAgo": 13013,
+        "normalYear": 13263
       }
     },
     {
@@ -1834,13 +1814,13 @@
           "unit": "g"
         }
       },
-      "price": 14258,
+      "price": 14247,
       "baseline": {
-        "weekAgo": 14250,
-        "twoWeeksAgo": 13318,
-        "monthAgo": 13676,
-        "yearAgo": 13229,
-        "normalYear": 11189
+        "weekAgo": 14243,
+        "twoWeeksAgo": 13327,
+        "monthAgo": 14654,
+        "yearAgo": 13221,
+        "normalYear": 11809
       }
     },
     {
@@ -1854,13 +1834,13 @@
           "unit": "g"
         }
       },
-      "price": 11315,
+      "price": 11329,
       "baseline": {
-        "weekAgo": 12063,
-        "twoWeeksAgo": 11653,
-        "monthAgo": 12140,
-        "yearAgo": 9784,
-        "normalYear": 8815
+        "weekAgo": 12066,
+        "twoWeeksAgo": 11672,
+        "monthAgo": 12294,
+        "yearAgo": 9794,
+        "normalYear": 9161
       }
     },
     {
@@ -1874,13 +1854,13 @@
           "unit": "g"
         }
       },
-      "price": 6097,
+      "price": 6104,
       "baseline": {
-        "weekAgo": 6484,
-        "twoWeeksAgo": 6163,
-        "monthAgo": 5514,
-        "yearAgo": 5649,
-        "normalYear": 4804
+        "weekAgo": 6485,
+        "twoWeeksAgo": 6203,
+        "monthAgo": 5558,
+        "yearAgo": 5582,
+        "normalYear": 4830
       }
     },
     {
@@ -1894,13 +1874,13 @@
           "unit": "g"
         }
       },
-      "price": 5709,
+      "price": 5697,
       "baseline": {
-        "weekAgo": 5672,
-        "twoWeeksAgo": 4920,
-        "monthAgo": 4877,
-        "yearAgo": 5035,
-        "normalYear": 4640
+        "weekAgo": 5670,
+        "twoWeeksAgo": 4918,
+        "monthAgo": 5041,
+        "yearAgo": 5005,
+        "normalYear": 4651
       }
     },
     {
@@ -1916,11 +1896,11 @@
       },
       "price": 4958,
       "baseline": {
-        "weekAgo": 5212,
-        "twoWeeksAgo": 4612,
-        "monthAgo": 4924,
-        "yearAgo": 4617,
-        "normalYear": 4216
+        "weekAgo": 5226,
+        "twoWeeksAgo": 4603,
+        "monthAgo": 4930,
+        "yearAgo": 4577,
+        "normalYear": 4222
       }
     },
     {
@@ -1934,13 +1914,13 @@
           "unit": "g"
         }
       },
-      "price": 7999,
+      "price": 7995,
       "baseline": {
-        "weekAgo": 8076,
-        "twoWeeksAgo": 8039,
-        "monthAgo": 7633,
-        "yearAgo": 7238,
-        "normalYear": 6208
+        "weekAgo": 8089,
+        "twoWeeksAgo": 8088,
+        "monthAgo": 7625,
+        "yearAgo": 7203,
+        "normalYear": 6215
       }
     },
     {
@@ -1954,13 +1934,13 @@
           "unit": "g"
         }
       },
-      "price": 7299,
+      "price": 7274,
       "baseline": {
-        "weekAgo": 7299,
-        "twoWeeksAgo": 6873,
-        "monthAgo": 7049,
-        "yearAgo": 6812,
-        "normalYear": 6250
+        "weekAgo": 7297,
+        "twoWeeksAgo": 6883,
+        "monthAgo": 7063,
+        "yearAgo": 6803,
+        "normalYear": 6252
       }
     },
     {
@@ -1974,13 +1954,13 @@
           "unit": "g"
         }
       },
-      "price": 6941,
+      "price": 6917,
       "baseline": {
-        "weekAgo": 6919,
-        "twoWeeksAgo": 6892,
-        "monthAgo": 6949,
-        "yearAgo": 5998,
-        "normalYear": 5715
+        "weekAgo": 6918,
+        "twoWeeksAgo": 6871,
+        "monthAgo": 6960,
+        "yearAgo": 5995,
+        "normalYear": 5714
       }
     },
     {
@@ -1996,11 +1976,11 @@
       },
       "price": 8590,
       "baseline": {
-        "weekAgo": 8999,
+        "weekAgo": 8528,
         "twoWeeksAgo": 9022,
         "monthAgo": 8550,
         "yearAgo": 8061,
-        "normalYear": 9310
+        "normalYear": 9233
       }
     },
     {
@@ -2020,7 +2000,7 @@
         "twoWeeksAgo": 7401,
         "monthAgo": 7153,
         "yearAgo": 7111,
-        "normalYear": 7728
+        "normalYear": 7749
       }
     },
     {
@@ -2040,7 +2020,7 @@
         "twoWeeksAgo": 7004,
         "monthAgo": 7008,
         "yearAgo": 6551,
-        "normalYear": 7077
+        "normalYear": 7107
       }
     },
     {
@@ -2054,13 +2034,13 @@
           "unit": "g"
         }
       },
-      "price": 1616,
+      "price": 1612,
       "baseline": {
         "weekAgo": 1592,
-        "twoWeeksAgo": 1557,
+        "twoWeeksAgo": 1561,
         "monthAgo": 1593,
-        "yearAgo": 1603,
-        "normalYear": 1441
+        "yearAgo": 1605,
+        "normalYear": 1448
       }
     },
     {
@@ -2074,13 +2054,13 @@
           "unit": "g"
         }
       },
-      "price": 2827,
+      "price": 2824,
       "baseline": {
-        "weekAgo": 2785,
-        "twoWeeksAgo": 2795,
-        "monthAgo": 2768,
-        "yearAgo": 2701,
-        "normalYear": 2592
+        "weekAgo": 2789,
+        "twoWeeksAgo": 2810,
+        "monthAgo": 2866,
+        "yearAgo": 2702,
+        "normalYear": 2605
       }
     },
     {
@@ -2094,13 +2074,13 @@
           "unit": "g"
         }
       },
-      "price": 1555,
+      "price": 1556,
       "baseline": {
-        "weekAgo": 1512,
-        "twoWeeksAgo": 1511,
-        "monthAgo": 1558,
-        "yearAgo": 1548,
-        "normalYear": 1424
+        "weekAgo": 1511,
+        "twoWeeksAgo": 1510,
+        "monthAgo": 1563,
+        "yearAgo": 1547,
+        "normalYear": 1425
       }
     },
     {
@@ -2114,13 +2094,13 @@
           "unit": "g"
         }
       },
-      "price": 2672,
+      "price": 2666,
       "baseline": {
-        "weekAgo": 2607,
-        "twoWeeksAgo": 2620,
-        "monthAgo": 2591,
-        "yearAgo": 2529,
-        "normalYear": 2377
+        "weekAgo": 2608,
+        "twoWeeksAgo": 2632,
+        "monthAgo": 2694,
+        "yearAgo": 2528,
+        "normalYear": 2387
       }
     },
     {
@@ -2136,11 +2116,11 @@
       },
       "price": 4925,
       "baseline": {
-        "weekAgo": 4907,
-        "twoWeeksAgo": 4711,
-        "monthAgo": 4744,
+        "weekAgo": 4908,
+        "twoWeeksAgo": 4748,
+        "monthAgo": 4754,
         "yearAgo": 4456,
-        "normalYear": 4227
+        "normalYear": 4264
       }
     },
     {
@@ -2156,11 +2136,11 @@
       },
       "price": 4610,
       "baseline": {
-        "weekAgo": 4249,
-        "twoWeeksAgo": 3950,
+        "weekAgo": 4252,
+        "twoWeeksAgo": 4054,
         "monthAgo": 4078,
-        "yearAgo": 4241,
-        "normalYear": 4213
+        "yearAgo": 4238,
+        "normalYear": 4253
       }
     },
     {
@@ -2177,10 +2157,10 @@
       "price": 5780,
       "baseline": {
         "weekAgo": 5813,
-        "twoWeeksAgo": 5968,
+        "twoWeeksAgo": 6063,
         "monthAgo": 5676,
         "yearAgo": 5030,
-        "normalYear": 4390
+        "normalYear": 4385
       }
     },
     {
@@ -2200,7 +2180,7 @@
         "twoWeeksAgo": 5306,
         "monthAgo": 5306,
         "yearAgo": 5874,
-        "normalYear": 4934
+        "normalYear": 4929
       }
     },
     {
@@ -2214,13 +2194,13 @@
           "unit": "g"
         }
       },
-      "price": 1548,
+      "price": 1547,
       "baseline": {
-        "weekAgo": 1560,
-        "twoWeeksAgo": 1507,
-        "monthAgo": 1530,
-        "yearAgo": 1487,
-        "normalYear": 1521
+        "weekAgo": 1566,
+        "twoWeeksAgo": 1523,
+        "monthAgo": 1536,
+        "yearAgo": 1489,
+        "normalYear": 1520
       }
     },
     {
@@ -2240,7 +2220,7 @@
         "twoWeeksAgo": null,
         "monthAgo": null,
         "yearAgo": null,
-        "normalYear": 7998
+        "normalYear": 8009
       }
     },
     {
@@ -2254,13 +2234,13 @@
           "unit": "kg"
         }
       },
-      "price": 5062,
+      "price": 5033,
       "baseline": {
         "weekAgo": 5117,
         "twoWeeksAgo": 5148,
-        "monthAgo": 5550,
-        "yearAgo": 5466,
-        "normalYear": 5393
+        "monthAgo": 5574,
+        "yearAgo": 5422,
+        "normalYear": 5415
       }
     },
     {
@@ -2278,9 +2258,9 @@
       "baseline": {
         "weekAgo": 4001,
         "twoWeeksAgo": 4011,
-        "monthAgo": 4079,
+        "monthAgo": 4084,
         "yearAgo": 3813,
-        "normalYear": 3506
+        "normalYear": 3502
       }
     },
     {
@@ -2300,7 +2280,7 @@
         "twoWeeksAgo": 7068,
         "monthAgo": 7354,
         "yearAgo": 6852,
-        "normalYear": 6806
+        "normalYear": 6591
       }
     },
     {
@@ -2317,8 +2297,8 @@
       "price": 2933,
       "baseline": {
         "weekAgo": 2945,
-        "twoWeeksAgo": 2970,
-        "monthAgo": 2987,
+        "twoWeeksAgo": 2985,
+        "monthAgo": 2985,
         "yearAgo": 2904,
         "normalYear": 2945
       }
@@ -2334,18 +2314,18 @@
           "unit": "손"
         }
       },
-      "price": 5253,
+      "price": 5255,
       "baseline": {
-        "weekAgo": 5146,
-        "twoWeeksAgo": 5878,
-        "monthAgo": null,
+        "weekAgo": 5166,
+        "twoWeeksAgo": 5854,
+        "monthAgo": 5931,
         "yearAgo": 6563,
-        "normalYear": 4989
+        "normalYear": 5402
       }
     },
     {
       "itemName": "고등어",
-      "kindName": "국산(신선 냉장)(1마리)",
+      "kindName": "국산(냉장)(1마리)",
       "rank": "大",
       "unit": {
         "quantity": 1,
@@ -2354,13 +2334,13 @@
           "unit": "마리"
         }
       },
-      "price": 4773,
+      "price": 4772,
       "baseline": {
-        "weekAgo": 4544,
-        "twoWeeksAgo": 4608,
-        "monthAgo": null,
-        "yearAgo": 4750,
-        "normalYear": 4447
+        "weekAgo": 4513,
+        "twoWeeksAgo": 4593,
+        "monthAgo": 4028,
+        "yearAgo": 4826,
+        "normalYear": 4822
       }
     },
     {
@@ -2376,11 +2356,11 @@
       },
       "price": null,
       "baseline": {
-        "weekAgo": 4292,
+        "weekAgo": 4363,
         "twoWeeksAgo": null,
         "monthAgo": null,
         "yearAgo": null,
-        "normalYear": 4489
+        "normalYear": 3937
       }
     },
     {
@@ -2394,13 +2374,13 @@
           "unit": "손"
         }
       },
-      "price": 11727,
+      "price": 11731,
       "baseline": {
-        "weekAgo": 11857,
-        "twoWeeksAgo": 11688,
-        "monthAgo": null,
+        "weekAgo": 11946,
+        "twoWeeksAgo": 11714,
+        "monthAgo": 11737,
         "yearAgo": 10287,
-        "normalYear": 8862
+        "normalYear": 9251
       }
     },
     {
@@ -2416,11 +2396,11 @@
       },
       "price": 7735,
       "baseline": {
-        "weekAgo": 7767,
-        "twoWeeksAgo": 7700,
-        "monthAgo": null,
-        "yearAgo": 6898,
-        "normalYear": 6631
+        "weekAgo": 7795,
+        "twoWeeksAgo": 7740,
+        "monthAgo": 7661,
+        "yearAgo": 6913,
+        "normalYear": 6738
       }
     },
     {
@@ -2434,13 +2414,13 @@
           "unit": "마리"
         }
       },
-      "price": 13668,
+      "price": 13939,
       "baseline": {
-        "weekAgo": 13809,
-        "twoWeeksAgo": 11656,
-        "monthAgo": null,
-        "yearAgo": 13148,
-        "normalYear": 12573
+        "weekAgo": 13943,
+        "twoWeeksAgo": 11583,
+        "monthAgo": 12544,
+        "yearAgo": 13157,
+        "normalYear": 13835
       }
     },
     {
@@ -2454,13 +2434,13 @@
           "unit": "마리"
         }
       },
-      "price": 7729,
+      "price": 7686,
       "baseline": {
-        "weekAgo": 8713,
-        "twoWeeksAgo": 7095,
-        "monthAgo": null,
-        "yearAgo": 7507,
-        "normalYear": 7463
+        "weekAgo": 8602,
+        "twoWeeksAgo": 7228,
+        "monthAgo": 7483,
+        "yearAgo": 7470,
+        "normalYear": 7547
       }
     },
     {
@@ -2476,11 +2456,11 @@
       },
       "price": 4850,
       "baseline": {
-        "weekAgo": 4817,
-        "twoWeeksAgo": 4141,
-        "monthAgo": null,
-        "yearAgo": 4183,
-        "normalYear": 4112
+        "weekAgo": 4951,
+        "twoWeeksAgo": 4197,
+        "monthAgo": 4448,
+        "yearAgo": 4310,
+        "normalYear": 4149
       }
     },
     {
@@ -2500,7 +2480,7 @@
         "twoWeeksAgo": null,
         "monthAgo": null,
         "yearAgo": null,
-        "normalYear": 9825
+        "normalYear": null
       }
     },
     {
@@ -2514,13 +2494,13 @@
           "unit": "마리"
         }
       },
-      "price": 5476,
+      "price": 5429,
       "baseline": {
-        "weekAgo": 5797,
-        "twoWeeksAgo": 5065,
-        "monthAgo": null,
-        "yearAgo": 5598,
-        "normalYear": 5213
+        "weekAgo": 5752,
+        "twoWeeksAgo": 5232,
+        "monthAgo": 4769,
+        "yearAgo": 5601,
+        "normalYear": 5393
       }
     },
     {
@@ -2534,13 +2514,13 @@
           "unit": "마리"
         }
       },
-      "price": 1738,
+      "price": 1707,
       "baseline": {
-        "weekAgo": 1583,
-        "twoWeeksAgo": 1461,
-        "monthAgo": null,
-        "yearAgo": 1745,
-        "normalYear": 1745
+        "weekAgo": 1636,
+        "twoWeeksAgo": 1484,
+        "monthAgo": 1597,
+        "yearAgo": 1758,
+        "normalYear": 1758
       }
     },
     {
@@ -2554,13 +2534,13 @@
           "unit": "마리"
         }
       },
-      "price": 1338,
+      "price": 1392,
       "baseline": {
-        "weekAgo": 1318,
-        "twoWeeksAgo": 1216,
-        "monthAgo": null,
+        "weekAgo": 1341,
+        "twoWeeksAgo": 1219,
+        "monthAgo": 1201,
         "yearAgo": 1261,
-        "normalYear": 1261
+        "normalYear": 1256
       }
     },
     {
@@ -2574,13 +2554,13 @@
           "unit": "마리"
         }
       },
-      "price": 1839,
+      "price": 1809,
       "baseline": {
-        "weekAgo": 1704,
-        "twoWeeksAgo": 1409,
-        "monthAgo": null,
+        "weekAgo": 1725,
+        "twoWeeksAgo": 1411,
+        "monthAgo": 1716,
         "yearAgo": 2295,
-        "normalYear": 1602
+        "normalYear": 1863
       }
     },
     {
@@ -2594,13 +2574,13 @@
           "unit": "마리"
         }
       },
-      "price": 1351,
+      "price": 1382,
       "baseline": {
         "weekAgo": null,
         "twoWeeksAgo": 1157,
-        "monthAgo": null,
+        "monthAgo": 1430,
         "yearAgo": 1360,
-        "normalYear": 1175
+        "normalYear": 1261
       }
     },
     {
@@ -2614,13 +2594,13 @@
           "unit": "마리"
         }
       },
-      "price": 3063,
+      "price": 3003,
       "baseline": {
         "weekAgo": 2670,
-        "twoWeeksAgo": 2164,
-        "monthAgo": null,
+        "twoWeeksAgo": 2338,
+        "monthAgo": 2700,
         "yearAgo": 2677,
-        "normalYear": 2677
+        "normalYear": 2759
       }
     },
     {
@@ -2634,13 +2614,13 @@
           "unit": "마리"
         }
       },
-      "price": 3837,
+      "price": 3904,
       "baseline": {
-        "weekAgo": 4476,
-        "twoWeeksAgo": 4101,
-        "monthAgo": null,
-        "yearAgo": 4140,
-        "normalYear": 3827
+        "weekAgo": 4453,
+        "twoWeeksAgo": 4127,
+        "monthAgo": 4207,
+        "yearAgo": 4142,
+        "normalYear": 3977
       }
     },
     {
@@ -2656,11 +2636,11 @@
       },
       "price": 2788,
       "baseline": {
-        "weekAgo": 2805,
+        "weekAgo": 2809,
         "twoWeeksAgo": 2800,
-        "monthAgo": null,
-        "yearAgo": 2750,
-        "normalYear": 2750
+        "monthAgo": 3007,
+        "yearAgo": 2761,
+        "normalYear": 2761
       }
     },
     {
@@ -2676,11 +2656,11 @@
       },
       "price": 7048,
       "baseline": {
-        "weekAgo": 8160,
+        "weekAgo": 7885,
         "twoWeeksAgo": 7188,
-        "monthAgo": null,
+        "monthAgo": 7069,
         "yearAgo": 7842,
-        "normalYear": 8170
+        "normalYear": 8789
       }
     },
     {
@@ -2694,13 +2674,13 @@
           "unit": "마리"
         }
       },
-      "price": 7489,
+      "price": 7422,
       "baseline": {
-        "weekAgo": 7664,
-        "twoWeeksAgo": 7587,
-        "monthAgo": null,
-        "yearAgo": 7818,
-        "normalYear": 7818
+        "weekAgo": 7915,
+        "twoWeeksAgo": 7497,
+        "monthAgo": 7913,
+        "yearAgo": 7875,
+        "normalYear": 7875
       }
     },
     {
@@ -2714,13 +2694,13 @@
           "unit": "마리"
         }
       },
-      "price": 8336,
+      "price": 8219,
       "baseline": {
         "weekAgo": null,
         "twoWeeksAgo": null,
         "monthAgo": null,
-        "yearAgo": 6305,
-        "normalYear": 7059
+        "yearAgo": 7277,
+        "normalYear": 7390
       }
     },
     {
@@ -2734,7 +2714,7 @@
           "unit": "마리"
         }
       },
-      "price": 8027,
+      "price": 7380,
       "baseline": {
         "weekAgo": null,
         "twoWeeksAgo": null,
@@ -2754,13 +2734,13 @@
           "unit": "마리"
         }
       },
-      "price": 6423,
+      "price": 6568,
       "baseline": {
         "weekAgo": 6227,
-        "twoWeeksAgo": 5430,
-        "monthAgo": null,
-        "yearAgo": 5601,
-        "normalYear": 5174
+        "twoWeeksAgo": 5442,
+        "monthAgo": 5602,
+        "yearAgo": 5684,
+        "normalYear": 5186
       }
     },
     {
@@ -2774,13 +2754,13 @@
           "unit": "마리"
         }
       },
-      "price": 5158,
+      "price": 5220,
       "baseline": {
-        "weekAgo": 4723,
-        "twoWeeksAgo": 3854,
-        "monthAgo": null,
-        "yearAgo": 4836,
-        "normalYear": 3981
+        "weekAgo": 4469,
+        "twoWeeksAgo": 3883,
+        "monthAgo": 3893,
+        "yearAgo": null,
+        "normalYear": 3443
       }
     },
     {
@@ -2794,13 +2774,13 @@
           "unit": "마리"
         }
       },
-      "price": 5429,
+      "price": 5398,
       "baseline": {
-        "weekAgo": 5219,
-        "twoWeeksAgo": 4976,
-        "monthAgo": null,
-        "yearAgo": 4992,
-        "normalYear": 4494
+        "weekAgo": 5197,
+        "twoWeeksAgo": 5136,
+        "monthAgo": 5326,
+        "yearAgo": 4995,
+        "normalYear": 4967
       }
     },
     {
@@ -2816,11 +2796,11 @@
       },
       "price": 3305,
       "baseline": {
-        "weekAgo": 3805,
+        "weekAgo": 3874,
         "twoWeeksAgo": 3664,
-        "monthAgo": null,
-        "yearAgo": 3327,
-        "normalYear": 3223
+        "monthAgo": 3153,
+        "yearAgo": 3253,
+        "normalYear": 3263
       }
     },
     {
@@ -2834,13 +2814,13 @@
           "unit": "g"
         }
       },
-      "price": 2500,
+      "price": 2499,
       "baseline": {
         "weekAgo": 2554,
-        "twoWeeksAgo": 2347,
-        "monthAgo": null,
+        "twoWeeksAgo": 2378,
+        "monthAgo": 2361,
         "yearAgo": 2425,
-        "normalYear": 2332
+        "normalYear": 2472
       }
     },
     {
@@ -2854,13 +2834,13 @@
           "unit": "g"
         }
       },
-      "price": 2958,
+      "price": 2948,
       "baseline": {
-        "weekAgo": 2674,
-        "twoWeeksAgo": 2379,
-        "monthAgo": null,
-        "yearAgo": 2900,
-        "normalYear": 2830
+        "weekAgo": 2676,
+        "twoWeeksAgo": 2428,
+        "monthAgo": 2389,
+        "yearAgo": 2895,
+        "normalYear": 2814
       }
     },
     {
@@ -2874,13 +2854,13 @@
           "unit": "g"
         }
       },
-      "price": 3594,
+      "price": 3582,
       "baseline": {
-        "weekAgo": 3632,
-        "twoWeeksAgo": 3281,
-        "monthAgo": null,
+        "weekAgo": 3608,
+        "twoWeeksAgo": 3435,
+        "monthAgo": 3316,
         "yearAgo": 3158,
-        "normalYear": 3190
+        "normalYear": 3235
       }
     },
     {
@@ -2897,10 +2877,10 @@
       "price": 83991,
       "baseline": {
         "weekAgo": 81050,
-        "twoWeeksAgo": 76612,
-        "monthAgo": null,
+        "twoWeeksAgo": 76662,
+        "monthAgo": 79553,
         "yearAgo": 78835,
-        "normalYear": 69350
+        "normalYear": 71895
       }
     },
     {
@@ -2918,9 +2898,9 @@
       "baseline": {
         "weekAgo": 1435,
         "twoWeeksAgo": 1426,
-        "monthAgo": null,
+        "monthAgo": 1427,
         "yearAgo": 1366,
-        "normalYear": 1080
+        "normalYear": 1166
       }
     },
     {
@@ -2938,9 +2918,9 @@
       "baseline": {
         "weekAgo": 2076,
         "twoWeeksAgo": 2060,
-        "monthAgo": null,
+        "monthAgo": 2057,
         "yearAgo": 2091,
-        "normalYear": 1780
+        "normalYear": 1881
       }
     },
     {
@@ -2958,9 +2938,9 @@
       "baseline": {
         "weekAgo": 3109,
         "twoWeeksAgo": 2963,
-        "monthAgo": null,
+        "monthAgo": 2989,
         "yearAgo": 3039,
-        "normalYear": 3059
+        "normalYear": 3020
       }
     },
     {
@@ -2974,13 +2954,13 @@
           "unit": "kg"
         }
       },
-      "price": 24117,
+      "price": 23811,
       "baseline": {
-        "weekAgo": 25638,
-        "twoWeeksAgo": 20185,
-        "monthAgo": null,
-        "yearAgo": 25328,
-        "normalYear": 26810
+        "weekAgo": 25760,
+        "twoWeeksAgo": 20517,
+        "monthAgo": 18757,
+        "yearAgo": 25170,
+        "normalYear": 27630
       }
     },
     {
@@ -2997,10 +2977,10 @@
       "price": 4742,
       "baseline": {
         "weekAgo": 4668,
-        "twoWeeksAgo": 4759,
-        "monthAgo": null,
+        "twoWeeksAgo": 4656,
+        "monthAgo": 4777,
         "yearAgo": 4514,
-        "normalYear": 4062
+        "normalYear": 4025
       }
     },
     {
@@ -3014,13 +2994,13 @@
           "unit": "kg"
         }
       },
-      "price": 20879,
+      "price": 21043,
       "baseline": {
-        "weekAgo": 21019,
-        "twoWeeksAgo": 18819,
-        "monthAgo": null,
-        "yearAgo": 14474,
-        "normalYear": 16654
+        "weekAgo": 20987,
+        "twoWeeksAgo": 18983,
+        "monthAgo": 20042,
+        "yearAgo": 14440,
+        "normalYear": 16619
       }
     },
     {
@@ -3034,13 +3014,13 @@
           "unit": "kg"
         }
       },
-      "price": 5723,
+      "price": 5727,
       "baseline": {
-        "weekAgo": 5695,
-        "twoWeeksAgo": 5555,
-        "monthAgo": null,
+        "weekAgo": 5698,
+        "twoWeeksAgo": 5646,
+        "monthAgo": 5715,
         "yearAgo": 5454,
-        "normalYear": 5115
+        "normalYear": 5153
       }
     },
     {
@@ -3054,13 +3034,13 @@
           "unit": "kg"
         }
       },
-      "price": 10711,
+      "price": 10728,
       "baseline": {
-        "weekAgo": 11073,
-        "twoWeeksAgo": 10657,
-        "monthAgo": null,
-        "yearAgo": 8407,
-        "normalYear": 10244
+        "weekAgo": 10730,
+        "twoWeeksAgo": 11015,
+        "monthAgo": 11132,
+        "yearAgo": 8713,
+        "normalYear": 10460
       }
     },
     {
@@ -3074,13 +3054,13 @@
           "unit": "마리"
         }
       },
-      "price": 13514,
+      "price": 13434,
       "baseline": {
-        "weekAgo": 13508,
-        "twoWeeksAgo": 12153,
-        "monthAgo": null,
-        "yearAgo": 11265,
-        "normalYear": 13367
+        "weekAgo": 13420,
+        "twoWeeksAgo": 11931,
+        "monthAgo": 11727,
+        "yearAgo": 11169,
+        "normalYear": 13433
       }
     },
     {
@@ -3094,13 +3074,13 @@
           "unit": "마리"
         }
       },
-      "price": 5256,
+      "price": 5293,
       "baseline": {
-        "weekAgo": 5304,
-        "twoWeeksAgo": 4870,
-        "monthAgo": null,
-        "yearAgo": 5227,
-        "normalYear": 4811
+        "weekAgo": 5212,
+        "twoWeeksAgo": 4966,
+        "monthAgo": 5398,
+        "yearAgo": 5241,
+        "normalYear": 4887
       }
     },
     {
@@ -3116,11 +3096,11 @@
       },
       "price": 16537,
       "baseline": {
-        "weekAgo": 16726,
-        "twoWeeksAgo": 15429,
-        "monthAgo": null,
-        "yearAgo": 22618,
-        "normalYear": 22618
+        "weekAgo": 16437,
+        "twoWeeksAgo": 15434,
+        "monthAgo": 15848,
+        "yearAgo": 22696,
+        "normalYear": 22696
       }
     },
     {
@@ -3136,11 +3116,11 @@
       },
       "price": 2904,
       "baseline": {
-        "weekAgo": 2887,
-        "twoWeeksAgo": 2924,
-        "monthAgo": null,
-        "yearAgo": 3171,
-        "normalYear": 3171
+        "weekAgo": 2893,
+        "twoWeeksAgo": 2951,
+        "monthAgo": 2798,
+        "yearAgo": 3191,
+        "normalYear": 3053
       }
     },
     {
@@ -3154,13 +3134,13 @@
           "unit": "kg"
         }
       },
-      "price": 3675,
+      "price": 3671,
       "baseline": {
-        "weekAgo": 3726,
-        "twoWeeksAgo": 3534,
-        "monthAgo": null,
+        "weekAgo": 3723,
+        "twoWeeksAgo": 3560,
+        "monthAgo": 3691,
         "yearAgo": 3611,
-        "normalYear": 3611
+        "normalYear": 4044
       }
     },
     {
@@ -3174,13 +3154,13 @@
           "unit": "kg"
         }
       },
-      "price": 6877,
+      "price": 6859,
       "baseline": {
-        "weekAgo": 8150,
-        "twoWeeksAgo": 6565,
-        "monthAgo": null,
-        "yearAgo": 6953,
-        "normalYear": 6953
+        "weekAgo": 7961,
+        "twoWeeksAgo": 6640,
+        "monthAgo": 7079,
+        "yearAgo": 6949,
+        "normalYear": 7311
       }
     },
     {
@@ -3198,9 +3178,9 @@
       "baseline": {
         "weekAgo": 3242,
         "twoWeeksAgo": 3142,
-        "monthAgo": null,
+        "monthAgo": 3164,
         "yearAgo": 3190,
-        "normalYear": 3190
+        "normalYear": 3466
       }
     },
     {
@@ -3214,13 +3194,13 @@
           "unit": "kg"
         }
       },
-      "price": 10913,
+      "price": 10920,
       "baseline": {
         "weekAgo": 10245,
-        "twoWeeksAgo": 10051,
-        "monthAgo": null,
-        "yearAgo": 11126,
-        "normalYear": 11126
+        "twoWeeksAgo": 10097,
+        "monthAgo": 9320,
+        "yearAgo": 11139,
+        "normalYear": 11139
       }
     },
     {
@@ -3238,7 +3218,7 @@
       "baseline": {
         "weekAgo": 24144,
         "twoWeeksAgo": 24407,
-        "monthAgo": null,
+        "monthAgo": 20693,
         "yearAgo": 19846,
         "normalYear": 19846
       }
@@ -3254,11 +3234,11 @@
           "unit": "kg"
         }
       },
-      "price": 16471,
+      "price": 16838,
       "baseline": {
-        "weekAgo": 16438,
-        "twoWeeksAgo": 16038,
-        "monthAgo": null,
+        "weekAgo": 16375,
+        "twoWeeksAgo": 16100,
+        "monthAgo": 18212,
         "yearAgo": 21428,
         "normalYear": 21428
       }
@@ -3276,9 +3256,9 @@
       },
       "price": 2311,
       "baseline": {
-        "weekAgo": 2331,
-        "twoWeeksAgo": 2070,
-        "monthAgo": null,
+        "weekAgo": 2333,
+        "twoWeeksAgo": 2086,
+        "monthAgo": 2338,
         "yearAgo": null,
         "normalYear": null
       }
@@ -3294,11 +3274,11 @@
           "unit": "kg"
         }
       },
-      "price": 8549,
+      "price": 8513,
       "baseline": {
-        "weekAgo": 9650,
-        "twoWeeksAgo": 8590,
-        "monthAgo": null,
+        "weekAgo": 9610,
+        "twoWeeksAgo": 8480,
+        "monthAgo": 8433,
         "yearAgo": null,
         "normalYear": null
       }
