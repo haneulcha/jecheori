@@ -1,1709 +1,9 @@
 {
   "schemaVersion": 3,
-  "fetchedAt": "2026-12-19T08:11:03.907Z",
-  "surveyedOn": "2026-12-18",
+  "fetchedAt": "2026-12-20T08:08:45.898Z",
+  "surveyedOn": "2026-12-20",
   "entries": [
     {
-      "itemName": "쌀",
-      "kindName": "20kg(20kg)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 20,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 63345,
-      "baseline": {
-        "weekAgo": 63302,
-        "twoWeeksAgo": null,
-        "monthAgo": 63412,
-        "yearAgo": 62418,
-        "normalYear": 58319
-      }
-    },
-    {
-      "itemName": "쌀",
-      "kindName": "10kg(10kg)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 10,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 35140,
-      "baseline": {
-        "weekAgo": 34434,
-        "twoWeeksAgo": null,
-        "monthAgo": 35372,
-        "yearAgo": 35124,
-        "normalYear": 31018
-      }
-    },
-    {
-      "itemName": "찹쌀",
-      "kindName": "일반계(1kg)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 4571,
-      "baseline": {
-        "weekAgo": 5052,
-        "twoWeeksAgo": null,
-        "monthAgo": 5184,
-        "yearAgo": 5124,
-        "normalYear": 4475
-      }
-    },
-    {
-      "itemName": "혼식곡",
-      "kindName": "국산(1kg)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 7824,
-      "baseline": {
-        "weekAgo": 7733,
-        "twoWeeksAgo": null,
-        "monthAgo": 7829,
-        "yearAgo": null,
-        "normalYear": null
-      }
-    },
-    {
-      "itemName": "현미",
-      "kindName": "찰현미(1kg)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 5552,
-      "baseline": {
-        "weekAgo": 5539,
-        "twoWeeksAgo": null,
-        "monthAgo": 5696,
-        "yearAgo": null,
-        "normalYear": null
-      }
-    },
-    {
-      "itemName": "보리쌀",
-      "kindName": "찰보리(1kg)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 4987,
-      "baseline": {
-        "weekAgo": 4968,
-        "twoWeeksAgo": null,
-        "monthAgo": 5058,
-        "yearAgo": null,
-        "normalYear": null
-      }
-    },
-    {
-      "itemName": "콩",
-      "kindName": "흰 콩(국산)(500g)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 500,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 4883,
-      "baseline": {
-        "weekAgo": 4846,
-        "twoWeeksAgo": null,
-        "monthAgo": 5053,
-        "yearAgo": 5023,
-        "normalYear": 5048
-      }
-    },
-    {
-      "itemName": "팥",
-      "kindName": "붉은 팥(국산)(500g)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 500,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 9493,
-      "baseline": {
-        "weekAgo": 12082,
-        "twoWeeksAgo": null,
-        "monthAgo": 13333,
-        "yearAgo": 12154,
-        "normalYear": 10958
-      }
-    },
-    {
-      "itemName": "녹두",
-      "kindName": "국산(500g)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 500,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 11331,
-      "baseline": {
-        "weekAgo": 12240,
-        "twoWeeksAgo": null,
-        "monthAgo": 12281,
-        "yearAgo": 11142,
-        "normalYear": 11840
-      }
-    },
-    {
-      "itemName": "고구마",
-      "kindName": "밤(1kg)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 4777,
-      "baseline": {
-        "weekAgo": 5116,
-        "twoWeeksAgo": null,
-        "monthAgo": 4792,
-        "yearAgo": 4543,
-        "normalYear": 5025
-      }
-    },
-    {
-      "itemName": "고구마",
-      "kindName": "밤(1kg)",
-      "rank": "중품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": null,
-      "baseline": {
-        "weekAgo": 3885,
-        "twoWeeksAgo": null,
-        "monthAgo": null,
-        "yearAgo": 4065,
-        "normalYear": 4322
-      }
-    },
-    {
-      "itemName": "감자",
-      "kindName": "수미(노지)(100g)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 100,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 339,
-      "baseline": {
-        "weekAgo": 337,
-        "twoWeeksAgo": null,
-        "monthAgo": 343,
-        "yearAgo": 387,
-        "normalYear": 366
-      }
-    },
-    {
-      "itemName": "감자",
-      "kindName": "수미(노지)(100g)",
-      "rank": "중품",
-      "unit": {
-        "quantity": 100,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 293,
-      "baseline": {
-        "weekAgo": 302,
-        "twoWeeksAgo": null,
-        "monthAgo": 302,
-        "yearAgo": 323,
-        "normalYear": 293
-      }
-    },
-    {
-      "itemName": "배추",
-      "kindName": "가을(1포기)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "포기"
-        }
-      },
-      "price": 3143,
-      "baseline": {
-        "weekAgo": 3104,
-        "twoWeeksAgo": null,
-        "monthAgo": 2390,
-        "yearAgo": null,
-        "normalYear": 3792
-      }
-    },
-    {
-      "itemName": "배추",
-      "kindName": "월동(1포기)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "포기"
-        }
-      },
-      "price": 3623,
-      "baseline": {
-        "weekAgo": 3450,
-        "twoWeeksAgo": null,
-        "monthAgo": null,
-        "yearAgo": 4964,
-        "normalYear": 4202
-      }
-    },
-    {
-      "itemName": "양배추",
-      "kindName": "양배추(1포기)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "포기"
-        }
-      },
-      "price": 3464,
-      "baseline": {
-        "weekAgo": 3697,
-        "twoWeeksAgo": null,
-        "monthAgo": 4298,
-        "yearAgo": 3689,
-        "normalYear": 4189
-      }
-    },
-    {
-      "itemName": "양배추",
-      "kindName": "양배추(1포기)",
-      "rank": "중품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "포기"
-        }
-      },
-      "price": 2594,
-      "baseline": {
-        "weekAgo": 2997,
-        "twoWeeksAgo": null,
-        "monthAgo": 3426,
-        "yearAgo": 2763,
-        "normalYear": 3188
-      }
-    },
-    {
-      "itemName": "시금치",
-      "kindName": "시금치(100g)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 100,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 1137,
-      "baseline": {
-        "weekAgo": 1172,
-        "twoWeeksAgo": null,
-        "monthAgo": 1022,
-        "yearAgo": 925,
-        "normalYear": 855
-      }
-    },
-    {
-      "itemName": "상추",
-      "kindName": "적(100g)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 100,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 1321,
-      "baseline": {
-        "weekAgo": 1164,
-        "twoWeeksAgo": null,
-        "monthAgo": 1225,
-        "yearAgo": 954,
-        "normalYear": 964
-      }
-    },
-    {
-      "itemName": "상추",
-      "kindName": "청(100g)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 100,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 1379,
-      "baseline": {
-        "weekAgo": 1140,
-        "twoWeeksAgo": null,
-        "monthAgo": 1253,
-        "yearAgo": 1050,
-        "normalYear": 1046
-      }
-    },
-    {
-      "itemName": "얼갈이배추",
-      "kindName": "얼갈이배추(1kg)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 3217,
-      "baseline": {
-        "weekAgo": 2807,
-        "twoWeeksAgo": null,
-        "monthAgo": 2466,
-        "yearAgo": 3423,
-        "normalYear": 2930
-      }
-    },
-    {
-      "itemName": "갓",
-      "kindName": "갓(1kg)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 3940,
-      "baseline": {
-        "weekAgo": 4106,
-        "twoWeeksAgo": null,
-        "monthAgo": 3454,
-        "yearAgo": 7179,
-        "normalYear": 5790
-      }
-    },
-    {
-      "itemName": "수박",
-      "kindName": "수박(1개)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 22406,
-      "baseline": {
-        "weekAgo": 21894,
-        "twoWeeksAgo": null,
-        "monthAgo": 20288,
-        "yearAgo": null,
-        "normalYear": 24361
-      }
-    },
-    {
-      "itemName": "수박",
-      "kindName": "수박(1개)",
-      "rank": "중품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 18755,
-      "baseline": {
-        "weekAgo": 19000,
-        "twoWeeksAgo": null,
-        "monthAgo": 17408,
-        "yearAgo": 25679,
-        "normalYear": 23120
-      }
-    },
-    {
-      "itemName": "오이",
-      "kindName": "가시계통(10개)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 10,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 24327,
-      "baseline": {
-        "weekAgo": 16895,
-        "twoWeeksAgo": null,
-        "monthAgo": 14429,
-        "yearAgo": 14370,
-        "normalYear": 14852
-      }
-    },
-    {
-      "itemName": "오이",
-      "kindName": "다다기계통(10개)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 10,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 17852,
-      "baseline": {
-        "weekAgo": 14530,
-        "twoWeeksAgo": null,
-        "monthAgo": 10999,
-        "yearAgo": 12398,
-        "normalYear": 11989
-      }
-    },
-    {
-      "itemName": "오이",
-      "kindName": "다다기계통(10개)",
-      "rank": "중품",
-      "unit": {
-        "quantity": 10,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 14151,
-      "baseline": {
-        "weekAgo": null,
-        "twoWeeksAgo": null,
-        "monthAgo": 9669,
-        "yearAgo": 7874,
-        "normalYear": 7734
-      }
-    },
-    {
-      "itemName": "오이",
-      "kindName": "취청(10개)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 10,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 19820,
-      "baseline": {
-        "weekAgo": 17696,
-        "twoWeeksAgo": null,
-        "monthAgo": 15172,
-        "yearAgo": 15489,
-        "normalYear": 15568
-      }
-    },
-    {
-      "itemName": "호박",
-      "kindName": "애호박(1개)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 2823,
-      "baseline": {
-        "weekAgo": 2147,
-        "twoWeeksAgo": null,
-        "monthAgo": 1811,
-        "yearAgo": 1594,
-        "normalYear": 1724
-      }
-    },
-    {
-      "itemName": "호박",
-      "kindName": "쥬키니(1개)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 3001,
-      "baseline": {
-        "weekAgo": 2509,
-        "twoWeeksAgo": null,
-        "monthAgo": 2169,
-        "yearAgo": 1838,
-        "normalYear": 1813
-      }
-    },
-    {
-      "itemName": "토마토",
-      "kindName": "토마토(1kg)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 3643,
-      "baseline": {
-        "weekAgo": 4156,
-        "twoWeeksAgo": null,
-        "monthAgo": 3832,
-        "yearAgo": 6107,
-        "normalYear": 6728
-      }
-    },
-    {
-      "itemName": "딸기",
-      "kindName": "설향(500g)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 500,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 10549,
-      "baseline": {
-        "weekAgo": 10073,
-        "twoWeeksAgo": null,
-        "monthAgo": 19181,
-        "yearAgo": 11562,
-        "normalYear": 11834
-      }
-    },
-    {
-      "itemName": "딸기",
-      "kindName": "설향(500g)",
-      "rank": "중품",
-      "unit": {
-        "quantity": 500,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 9098,
-      "baseline": {
-        "weekAgo": 8987,
-        "twoWeeksAgo": null,
-        "monthAgo": 19025,
-        "yearAgo": 9882,
-        "normalYear": 9803
-      }
-    },
-    {
-      "itemName": "무",
-      "kindName": "가을(1개)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 1913,
-      "baseline": {
-        "weekAgo": 2158,
-        "twoWeeksAgo": null,
-        "monthAgo": 1780,
-        "yearAgo": 2196,
-        "normalYear": 2453
-      }
-    },
-    {
-      "itemName": "무",
-      "kindName": "가을(1개)",
-      "rank": "중품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": null,
-      "baseline": {
-        "weekAgo": 1524,
-        "twoWeeksAgo": null,
-        "monthAgo": 1670,
-        "yearAgo": 1906,
-        "normalYear": 1983
-      }
-    },
-    {
-      "itemName": "무",
-      "kindName": "월동(1개)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 1874,
-      "baseline": {
-        "weekAgo": 1712,
-        "twoWeeksAgo": null,
-        "monthAgo": null,
-        "yearAgo": 2282,
-        "normalYear": 2167
-      }
-    },
-    {
-      "itemName": "당근",
-      "kindName": "무세척(국산)(1kg)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 4556,
-      "baseline": {
-        "weekAgo": 4231,
-        "twoWeeksAgo": null,
-        "monthAgo": 4701,
-        "yearAgo": 3034,
-        "normalYear": 4293
-      }
-    },
-    {
-      "itemName": "당근",
-      "kindName": "무세척(국산)(1kg)",
-      "rank": "중품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": null,
-      "baseline": {
-        "weekAgo": 3932,
-        "twoWeeksAgo": null,
-        "monthAgo": 3978,
-        "yearAgo": null,
-        "normalYear": 4528
-      }
-    },
-    {
-      "itemName": "열무",
-      "kindName": "열무(1kg)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 3128,
-      "baseline": {
-        "weekAgo": 3001,
-        "twoWeeksAgo": null,
-        "monthAgo": 2875,
-        "yearAgo": 4021,
-        "normalYear": 3667
-      }
-    },
-    {
-      "itemName": "건고추",
-      "kindName": "화건(600g)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 600,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 17338,
-      "baseline": {
-        "weekAgo": 17243,
-        "twoWeeksAgo": null,
-        "monthAgo": 16318,
-        "yearAgo": 17121,
-        "normalYear": 17875
-      }
-    },
-    {
-      "itemName": "풋고추",
-      "kindName": "풋고추(녹광 등)(100g)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 100,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 1766,
-      "baseline": {
-        "weekAgo": 1537,
-        "twoWeeksAgo": null,
-        "monthAgo": 1708,
-        "yearAgo": 1470,
-        "normalYear": 1345
-      }
-    },
-    {
-      "itemName": "풋고추",
-      "kindName": "꽈리고추(100g)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 100,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 1755,
-      "baseline": {
-        "weekAgo": 1396,
-        "twoWeeksAgo": null,
-        "monthAgo": 1568,
-        "yearAgo": 1520,
-        "normalYear": 1376
-      }
-    },
-    {
-      "itemName": "풋고추",
-      "kindName": "청양고추(100g)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 100,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 1540,
-      "baseline": {
-        "weekAgo": 1326,
-        "twoWeeksAgo": null,
-        "monthAgo": 1204,
-        "yearAgo": 1251,
-        "normalYear": 1259
-      }
-    },
-    {
-      "itemName": "풋고추",
-      "kindName": "오이맛고추(100g)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 100,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 1278,
-      "baseline": {
-        "weekAgo": 1056,
-        "twoWeeksAgo": null,
-        "monthAgo": 1020,
-        "yearAgo": 1085,
-        "normalYear": 1119
-      }
-    },
-    {
-      "itemName": "붉은고추",
-      "kindName": "붉은고추(100g)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 100,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 2067,
-      "baseline": {
-        "weekAgo": 2037,
-        "twoWeeksAgo": null,
-        "monthAgo": 1958,
-        "yearAgo": 3139,
-        "normalYear": 2792
-      }
-    },
-    {
-      "itemName": "양파",
-      "kindName": "양파(1kg)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 2423,
-      "baseline": {
-        "weekAgo": 2563,
-        "twoWeeksAgo": null,
-        "monthAgo": 2124,
-        "yearAgo": 1839,
-        "normalYear": 2080
-      }
-    },
-    {
-      "itemName": "파",
-      "kindName": "대파(1kg)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 3383,
-      "baseline": {
-        "weekAgo": 3227,
-        "twoWeeksAgo": null,
-        "monthAgo": 2228,
-        "yearAgo": 3819,
-        "normalYear": 3829
-      }
-    },
-    {
-      "itemName": "파",
-      "kindName": "쪽파(1kg)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 7111,
-      "baseline": {
-        "weekAgo": 6186,
-        "twoWeeksAgo": null,
-        "monthAgo": 3779,
-        "yearAgo": 8581,
-        "normalYear": 10122
-      }
-    },
-    {
-      "itemName": "생강",
-      "kindName": "국산(1kg)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 12535,
-      "baseline": {
-        "weekAgo": 12211,
-        "twoWeeksAgo": null,
-        "monthAgo": 8159,
-        "yearAgo": 13877,
-        "normalYear": 12751
-      }
-    },
-    {
-      "itemName": "고춧가루",
-      "kindName": "국산(1kg)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 30566,
-      "baseline": {
-        "weekAgo": 30560,
-        "twoWeeksAgo": null,
-        "monthAgo": 30204,
-        "yearAgo": 30106,
-        "normalYear": 31479
-      }
-    },
-    {
-      "itemName": "고춧가루",
-      "kindName": "중국(1kg)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 13573,
-      "baseline": {
-        "weekAgo": 13573,
-        "twoWeeksAgo": null,
-        "monthAgo": 13627,
-        "yearAgo": 13432,
-        "normalYear": 13423
-      }
-    },
-    {
-      "itemName": "가지",
-      "kindName": "가지(3개)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 3,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 5024,
-      "baseline": {
-        "weekAgo": 3113,
-        "twoWeeksAgo": null,
-        "monthAgo": 3313,
-        "yearAgo": null,
-        "normalYear": null
-      }
-    },
-    {
-      "itemName": "미나리",
-      "kindName": "미나리(100g)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 100,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 1898,
-      "baseline": {
-        "weekAgo": 1870,
-        "twoWeeksAgo": null,
-        "monthAgo": 1629,
-        "yearAgo": 1812,
-        "normalYear": 1692
-      }
-    },
-    {
-      "itemName": "깻잎",
-      "kindName": "깻잎(50g)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 50,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 1668,
-      "baseline": {
-        "weekAgo": 1418,
-        "twoWeeksAgo": null,
-        "monthAgo": 1507,
-        "yearAgo": 1416,
-        "normalYear": 1324
-      }
-    },
-    {
-      "itemName": "부추",
-      "kindName": "부추(100g)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 100,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 1292,
-      "baseline": {
-        "weekAgo": 1219,
-        "twoWeeksAgo": null,
-        "monthAgo": 855,
-        "yearAgo": null,
-        "normalYear": null
-      }
-    },
-    {
-      "itemName": "피망",
-      "kindName": "청(100g)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 100,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 2071,
-      "baseline": {
-        "weekAgo": 1560,
-        "twoWeeksAgo": null,
-        "monthAgo": 1414,
-        "yearAgo": 1243,
-        "normalYear": 1329
-      }
-    },
-    {
-      "itemName": "파프리카",
-      "kindName": "파프리카(1개)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 1553,
-      "baseline": {
-        "weekAgo": 1406,
-        "twoWeeksAgo": null,
-        "monthAgo": 1225,
-        "yearAgo": 1691,
-        "normalYear": 1675
-      }
-    },
-    {
-      "itemName": "파프리카",
-      "kindName": "파프리카(1개)",
-      "rank": "중품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": null,
-      "baseline": {
-        "weekAgo": 1178,
-        "twoWeeksAgo": null,
-        "monthAgo": 1198,
-        "yearAgo": 1424,
-        "normalYear": 1285
-      }
-    },
-    {
-      "itemName": "멜론",
-      "kindName": "멜론(1개)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 13176,
-      "baseline": {
-        "weekAgo": 12255,
-        "twoWeeksAgo": null,
-        "monthAgo": 10036,
-        "yearAgo": 12596,
-        "normalYear": 14207
-      }
-    },
-    {
-      "itemName": "깐마늘(국산)",
-      "kindName": "깐마늘(국산)(1kg)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 10741,
-      "baseline": {
-        "weekAgo": 10165,
-        "twoWeeksAgo": null,
-        "monthAgo": 10523,
-        "yearAgo": 10210,
-        "normalYear": 9910
-      }
-    },
-    {
-      "itemName": "깐마늘(국산)",
-      "kindName": "깐마늘(국산)(1kg)",
-      "rank": "중품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 9355,
-      "baseline": {
-        "weekAgo": 9383,
-        "twoWeeksAgo": null,
-        "monthAgo": 8685,
-        "yearAgo": 9129,
-        "normalYear": 8243
-      }
-    },
-    {
-      "itemName": "알배기배추",
-      "kindName": "알배기배추(1포기)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "포기"
-        }
-      },
-      "price": 2449,
-      "baseline": {
-        "weekAgo": 2665,
-        "twoWeeksAgo": null,
-        "monthAgo": 2819,
-        "yearAgo": 2952,
-        "normalYear": 2829
-      }
-    },
-    {
-      "itemName": "알배기배추",
-      "kindName": "알배기배추(1포기)",
-      "rank": "중품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "포기"
-        }
-      },
-      "price": 1653,
-      "baseline": {
-        "weekAgo": 1703,
-        "twoWeeksAgo": null,
-        "monthAgo": 1794,
-        "yearAgo": 1728,
-        "normalYear": 1729
-      }
-    },
-    {
-      "itemName": "브로콜리",
-      "kindName": "브로콜리(국산)(1개)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 2025,
-      "baseline": {
-        "weekAgo": 1995,
-        "twoWeeksAgo": null,
-        "monthAgo": 2286,
-        "yearAgo": 2587,
-        "normalYear": 2117
-      }
-    },
-    {
-      "itemName": "방울토마토",
-      "kindName": "대추방울토마토(1kg)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 6357,
-      "baseline": {
-        "weekAgo": 6289,
-        "twoWeeksAgo": null,
-        "monthAgo": 7550,
-        "yearAgo": 9174,
-        "normalYear": 10182
-      }
-    },
-    {
-      "itemName": "사과",
-      "kindName": "후지(10개)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 10,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 19288,
-      "baseline": {
-        "weekAgo": 19730,
-        "twoWeeksAgo": null,
-        "monthAgo": 18196,
-        "yearAgo": 27639,
-        "normalYear": 27162
-      }
-    },
-    {
-      "itemName": "사과",
-      "kindName": "후지(10개)",
-      "rank": "중품",
-      "unit": {
-        "quantity": 10,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 15327,
-      "baseline": {
-        "weekAgo": 14894,
-        "twoWeeksAgo": null,
-        "monthAgo": 15206,
-        "yearAgo": 20384,
-        "normalYear": 19916
-      }
-    },
-    {
-      "itemName": "사과",
-      "kindName": "시나노골드(10개)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 10,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 16271,
-      "baseline": {
-        "weekAgo": 16090,
-        "twoWeeksAgo": null,
-        "monthAgo": 16505,
-        "yearAgo": null,
-        "normalYear": null
-      }
-    },
-    {
-      "itemName": "사과",
-      "kindName": "시나노골드(10개)",
-      "rank": "중품",
-      "unit": {
-        "quantity": 10,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 12681,
-      "baseline": {
-        "weekAgo": 12300,
-        "twoWeeksAgo": null,
-        "monthAgo": 13526,
-        "yearAgo": null,
-        "normalYear": null
-      }
-    },
-    {
-      "itemName": "배",
-      "kindName": "신고(10개)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 10,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 28481,
-      "baseline": {
-        "weekAgo": 29028,
-        "twoWeeksAgo": null,
-        "monthAgo": 26638,
-        "yearAgo": 26867,
-        "normalYear": 32998
-      }
-    },
-    {
-      "itemName": "배",
-      "kindName": "신고(10개)",
-      "rank": "중품",
-      "unit": {
-        "quantity": 10,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 22171,
-      "baseline": {
-        "weekAgo": 21714,
-        "twoWeeksAgo": null,
-        "monthAgo": 19120,
-        "yearAgo": 20959,
-        "normalYear": 26409
-      }
-    },
-    {
-      "itemName": "포도",
-      "kindName": "샤인머스켓(2kg)",
-      "rank": "L과",
-      "unit": {
-        "quantity": 2,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 12981,
-      "baseline": {
-        "weekAgo": 12116,
-        "twoWeeksAgo": null,
-        "monthAgo": 11591,
-        "yearAgo": 13532,
-        "normalYear": 17205
-      }
-    },
-    {
-      "itemName": "감귤",
-      "kindName": "노지(10개)",
-      "rank": "M과",
-      "unit": {
-        "quantity": 10,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 3268,
-      "baseline": {
-        "weekAgo": 3706,
-        "twoWeeksAgo": null,
-        "monthAgo": 3733,
-        "yearAgo": 3774,
-        "normalYear": 3892
-      }
-    },
-    {
-      "itemName": "감귤",
-      "kindName": "노지(10개)",
-      "rank": "S과",
-      "unit": {
-        "quantity": 10,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 2611,
-      "baseline": {
-        "weekAgo": 2928,
-        "twoWeeksAgo": null,
-        "monthAgo": 2908,
-        "yearAgo": 3086,
-        "normalYear": 3143
-      }
-    },
-    {
-      "itemName": "단감",
-      "kindName": "부유(5개)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 5,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 6571,
-      "baseline": {
-        "weekAgo": 6668,
-        "twoWeeksAgo": null,
-        "monthAgo": 5780,
-        "yearAgo": 7020,
-        "normalYear": 7323
-      }
-    },
-    {
-      "itemName": "단감",
-      "kindName": "부유(5개)",
-      "rank": "중품",
-      "unit": {
-        "quantity": 5,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 4636,
-      "baseline": {
-        "weekAgo": 5108,
-        "twoWeeksAgo": null,
-        "monthAgo": 4305,
-        "yearAgo": 4822,
-        "normalYear": 5091
-      }
-    },
-    {
-      "itemName": "바나나",
-      "kindName": "수입(100g)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 100,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 298,
-      "baseline": {
-        "weekAgo": 300,
-        "twoWeeksAgo": null,
-        "monthAgo": 289,
-        "yearAgo": 332,
-        "normalYear": 313
-      }
-    },
-    {
-      "itemName": "바나나",
-      "kindName": "수입(100g)",
-      "rank": "중품",
-      "unit": {
-        "quantity": 100,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 264,
-      "baseline": {
-        "weekAgo": 257,
-        "twoWeeksAgo": null,
-        "monthAgo": 243,
-        "yearAgo": 239,
-        "normalYear": 245
-      }
-    },
-    {
-      "itemName": "파인애플",
-      "kindName": "수입(1개)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 6588,
-      "baseline": {
-        "weekAgo": 7234,
-        "twoWeeksAgo": null,
-        "monthAgo": 7453,
-        "yearAgo": 7507,
-        "normalYear": 7239
-      }
-    },
-    {
-      "itemName": "파인애플",
-      "kindName": "수입(1개)",
-      "rank": "중품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 6249,
-      "baseline": {
-        "weekAgo": 5932,
-        "twoWeeksAgo": null,
-        "monthAgo": 6100,
-        "yearAgo": 6427,
-        "normalYear": 5868
-      }
-    },
-    {
-      "itemName": "레몬",
-      "kindName": "수입(10개)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 10,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 9249,
-      "baseline": {
-        "weekAgo": 9229,
-        "twoWeeksAgo": null,
-        "monthAgo": 9091,
-        "yearAgo": 9664,
-        "normalYear": 10261
-      }
-    },
-    {
-      "itemName": "레몬",
-      "kindName": "수입(10개)",
-      "rank": "중품",
-      "unit": {
-        "quantity": 10,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 8381,
-      "baseline": {
-        "weekAgo": 8537,
-        "twoWeeksAgo": null,
-        "monthAgo": 6426,
-        "yearAgo": 7501,
-        "normalYear": 8279
-      }
-    },
-    {
-      "itemName": "망고",
-      "kindName": "수입(1개)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 5843,
-      "baseline": {
-        "weekAgo": 6132,
-        "twoWeeksAgo": null,
-        "monthAgo": 4970,
-        "yearAgo": 6567,
-        "normalYear": 5713
-      }
-    },
-    {
-      "itemName": "블루베리",
-      "kindName": "수입(냉동)(1kg)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 12724,
-      "baseline": {
-        "weekAgo": 12449,
-        "twoWeeksAgo": null,
-        "monthAgo": 11496,
-        "yearAgo": null,
-        "normalYear": null
-      }
-    },
-    {
-      "itemName": "아보카도",
-      "kindName": "수입(1개)",
-      "rank": "상품",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "개"
-        }
-      },
-      "price": 1811,
-      "baseline": {
-        "weekAgo": 1805,
-        "twoWeeksAgo": null,
-        "monthAgo": 1868,
-        "yearAgo": 2016,
-        "normalYear": 2043
-      }
-    },
-    {
       "itemName": "소",
       "kindName": "안심",
       "rank": "1++등급",
@@ -1714,13 +14,13 @@
           "unit": "g"
         }
       },
-      "price": 19779,
+      "price": 19693,
       "baseline": {
-        "weekAgo": 20008,
-        "twoWeeksAgo": 18921,
-        "monthAgo": 19888,
-        "yearAgo": 15648,
-        "normalYear": 14792
+        "weekAgo": 19973,
+        "twoWeeksAgo": 18836,
+        "monthAgo": 19921,
+        "yearAgo": 15160,
+        "normalYear": 14833
       }
     },
     {
@@ -1734,13 +34,13 @@
           "unit": "g"
         }
       },
-      "price": 17631,
+      "price": 17545,
       "baseline": {
-        "weekAgo": 17642,
-        "twoWeeksAgo": 17856,
-        "monthAgo": 17199,
-        "yearAgo": 13736,
-        "normalYear": 13801
+        "weekAgo": 17741,
+        "twoWeeksAgo": 17843,
+        "monthAgo": 16741,
+        "yearAgo": 13022,
+        "normalYear": 13881
       }
     },
     {
@@ -1754,13 +54,13 @@
           "unit": "g"
         }
       },
-      "price": 16243,
+      "price": 16186,
       "baseline": {
-        "weekAgo": 16280,
-        "twoWeeksAgo": 15494,
-        "monthAgo": 16836,
-        "yearAgo": 13029,
-        "normalYear": 12784
+        "weekAgo": 16322,
+        "twoWeeksAgo": 15499,
+        "monthAgo": 16446,
+        "yearAgo": 13096,
+        "normalYear": 13049
       }
     },
     {
@@ -1774,13 +74,13 @@
           "unit": "g"
         }
       },
-      "price": 16467,
+      "price": 16306,
       "baseline": {
-        "weekAgo": 16602,
-        "twoWeeksAgo": 15318,
-        "monthAgo": 16593,
-        "yearAgo": 13169,
-        "normalYear": 12995
+        "weekAgo": 16547,
+        "twoWeeksAgo": 15466,
+        "monthAgo": 16598,
+        "yearAgo": 12994,
+        "normalYear": 12915
       }
     },
     {
@@ -1794,13 +94,13 @@
           "unit": "g"
         }
       },
-      "price": 14118,
+      "price": 14035,
       "baseline": {
-        "weekAgo": 14274,
-        "twoWeeksAgo": 14295,
-        "monthAgo": 13865,
-        "yearAgo": 12005,
-        "normalYear": 11567
+        "weekAgo": 14189,
+        "twoWeeksAgo": 14232,
+        "monthAgo": 13354,
+        "yearAgo": 11951,
+        "normalYear": 11610
       }
     },
     {
@@ -1814,13 +114,13 @@
           "unit": "g"
         }
       },
-      "price": 12007,
+      "price": 11889,
       "baseline": {
-        "weekAgo": 11893,
-        "twoWeeksAgo": 11262,
-        "monthAgo": 12056,
-        "yearAgo": 9713,
-        "normalYear": 9830
+        "weekAgo": 11993,
+        "twoWeeksAgo": 11226,
+        "monthAgo": 11611,
+        "yearAgo": 9677,
+        "normalYear": 9882
       }
     },
     {
@@ -1834,13 +134,13 @@
           "unit": "g"
         }
       },
-      "price": 5967,
+      "price": 5986,
       "baseline": {
-        "weekAgo": 6000,
-        "twoWeeksAgo": 6012,
-        "monthAgo": 6403,
-        "yearAgo": 5044,
-        "normalYear": 4758
+        "weekAgo": 6007,
+        "twoWeeksAgo": 6051,
+        "monthAgo": 6058,
+        "yearAgo": 5043,
+        "normalYear": 4580
       }
     },
     {
@@ -1854,13 +154,13 @@
           "unit": "g"
         }
       },
-      "price": 4919,
+      "price": 4961,
       "baseline": {
-        "weekAgo": 4965,
-        "twoWeeksAgo": 5675,
-        "monthAgo": 5481,
-        "yearAgo": 5070,
-        "normalYear": 4733
+        "weekAgo": 4941,
+        "twoWeeksAgo": 5681,
+        "monthAgo": 4880,
+        "yearAgo": 5087,
+        "normalYear": 4739
       }
     },
     {
@@ -1874,13 +174,13 @@
           "unit": "g"
         }
       },
-      "price": 4950,
+      "price": 4951,
       "baseline": {
-        "weekAgo": 4644,
-        "twoWeeksAgo": 4957,
-        "monthAgo": 5213,
-        "yearAgo": 4520,
-        "normalYear": 4433
+        "weekAgo": 4636,
+        "twoWeeksAgo": 4982,
+        "monthAgo": 4612,
+        "yearAgo": 4532,
+        "normalYear": 4415
       }
     },
     {
@@ -1894,13 +194,13 @@
           "unit": "g"
         }
       },
-      "price": 7987,
+      "price": 7967,
       "baseline": {
-        "weekAgo": 7984,
-        "twoWeeksAgo": 8034,
-        "monthAgo": 8091,
-        "yearAgo": 6763,
-        "normalYear": 6223
+        "weekAgo": 7997,
+        "twoWeeksAgo": 7989,
+        "monthAgo": 8009,
+        "yearAgo": 6723,
+        "normalYear": 5952
       }
     },
     {
@@ -1914,12 +214,12 @@
           "unit": "g"
         }
       },
-      "price": 7181,
+      "price": 7174,
       "baseline": {
-        "weekAgo": 7197,
-        "twoWeeksAgo": 7283,
-        "monthAgo": 7189,
-        "yearAgo": 6786,
+        "weekAgo": 7193,
+        "twoWeeksAgo": 7313,
+        "monthAgo": 6865,
+        "yearAgo": 6811,
         "normalYear": 6297
       }
     },
@@ -1934,13 +234,13 @@
           "unit": "g"
         }
       },
-      "price": 6905,
+      "price": 6879,
       "baseline": {
-        "weekAgo": 6864,
-        "twoWeeksAgo": 6914,
-        "monthAgo": 6981,
-        "yearAgo": 6218,
-        "normalYear": 5915
+        "weekAgo": 6912,
+        "twoWeeksAgo": 6902,
+        "monthAgo": 6873,
+        "yearAgo": 6273,
+        "normalYear": 5886
       }
     },
     {
@@ -1954,13 +254,13 @@
           "unit": "g"
         }
       },
-      "price": 8651,
+      "price": 8604,
       "baseline": {
-        "weekAgo": 8590,
-        "twoWeeksAgo": 8528,
-        "monthAgo": 8538,
-        "yearAgo": 7995,
-        "normalYear": 9202
+        "weekAgo": 8651,
+        "twoWeeksAgo": 8590,
+        "monthAgo": 8592,
+        "yearAgo": 8059,
+        "normalYear": 9314
       }
     },
     {
@@ -1977,10 +277,10 @@
       "price": 7557,
       "baseline": {
         "weekAgo": 7557,
-        "twoWeeksAgo": 7700,
-        "monthAgo": 7214,
-        "yearAgo": 7076,
-        "normalYear": 7379
+        "twoWeeksAgo": 7557,
+        "monthAgo": 7426,
+        "yearAgo": 7009,
+        "normalYear": 7398
       }
     },
     {
@@ -1994,13 +294,13 @@
           "unit": "g"
         }
       },
-      "price": 7194,
+      "price": 7187,
       "baseline": {
-        "weekAgo": 7003,
-        "twoWeeksAgo": 7093,
-        "monthAgo": 6875,
-        "yearAgo": 6570,
-        "normalYear": 6771
+        "weekAgo": 6994,
+        "twoWeeksAgo": 6880,
+        "monthAgo": 7004,
+        "yearAgo": 6615,
+        "normalYear": 6736
       }
     },
     {
@@ -2014,13 +314,13 @@
           "unit": "g"
         }
       },
-      "price": 1576,
+      "price": 1581,
       "baseline": {
-        "weekAgo": 1493,
-        "twoWeeksAgo": 1585,
-        "monthAgo": 1524,
-        "yearAgo": 1538,
-        "normalYear": 1429
+        "weekAgo": 1487,
+        "twoWeeksAgo": 1594,
+        "monthAgo": 1523,
+        "yearAgo": 1541,
+        "normalYear": 1430
       }
     },
     {
@@ -2034,13 +334,13 @@
           "unit": "g"
         }
       },
-      "price": 2682,
+      "price": 2666,
       "baseline": {
-        "weekAgo": 2670,
-        "twoWeeksAgo": 2764,
-        "monthAgo": 2819,
-        "yearAgo": 2563,
-        "normalYear": 2630
+        "weekAgo": 2659,
+        "twoWeeksAgo": 2803,
+        "monthAgo": 2771,
+        "yearAgo": 2626,
+        "normalYear": 2600
       }
     },
     {
@@ -2054,13 +354,13 @@
           "unit": "g"
         }
       },
-      "price": 1553,
+      "price": 1546,
       "baseline": {
         "weekAgo": 1478,
-        "twoWeeksAgo": 1548,
-        "monthAgo": 1569,
-        "yearAgo": 1543,
-        "normalYear": 1428
+        "twoWeeksAgo": 1544,
+        "monthAgo": 1497,
+        "yearAgo": 1547,
+        "normalYear": 1433
       }
     },
     {
@@ -2074,13 +374,13 @@
           "unit": "g"
         }
       },
-      "price": 2486,
+      "price": 2471,
       "baseline": {
-        "weekAgo": 2494,
-        "twoWeeksAgo": 2598,
-        "monthAgo": 2606,
-        "yearAgo": 2392,
-        "normalYear": 2376
+        "weekAgo": 2485,
+        "twoWeeksAgo": 2643,
+        "monthAgo": 2579,
+        "yearAgo": 2356,
+        "normalYear": 2366
       }
     },
     {
@@ -2094,13 +394,13 @@
           "unit": "g"
         }
       },
-      "price": 4924,
+      "price": 4930,
       "baseline": {
-        "weekAgo": 4928,
-        "twoWeeksAgo": 4894,
-        "monthAgo": 4764,
-        "yearAgo": 4481,
-        "normalYear": 4341
+        "weekAgo": 4937,
+        "twoWeeksAgo": 4940,
+        "monthAgo": 4712,
+        "yearAgo": 4533,
+        "normalYear": 4351
       }
     },
     {
@@ -2114,13 +414,13 @@
           "unit": "g"
         }
       },
-      "price": 4580,
+      "price": 4431,
       "baseline": {
-        "weekAgo": 4645,
-        "twoWeeksAgo": 4623,
-        "monthAgo": 4015,
-        "yearAgo": 4334,
-        "normalYear": 4326
+        "weekAgo": 4600,
+        "twoWeeksAgo": 4625,
+        "monthAgo": 3953,
+        "yearAgo": 4376,
+        "normalYear": 4334
       }
     },
     {
@@ -2134,13 +434,13 @@
           "unit": "g"
         }
       },
-      "price": 5034,
+      "price": 5159,
       "baseline": {
-        "weekAgo": 5521,
-        "twoWeeksAgo": 5872,
-        "monthAgo": 5943,
-        "yearAgo": 4903,
-        "normalYear": 4364
+        "weekAgo": 5516,
+        "twoWeeksAgo": 5851,
+        "monthAgo": 5966,
+        "yearAgo": 4744,
+        "normalYear": 4325
       }
     },
     {
@@ -2159,8 +459,8 @@
         "weekAgo": 5680,
         "twoWeeksAgo": 3976,
         "monthAgo": 5306,
-        "yearAgo": 5021,
-        "normalYear": 4965
+        "yearAgo": 4482,
+        "normalYear": 4501
       }
     },
     {
@@ -2174,13 +474,13 @@
           "unit": "g"
         }
       },
-      "price": 1545,
+      "price": 1539,
       "baseline": {
-        "weekAgo": 1546,
-        "twoWeeksAgo": 1558,
-        "monthAgo": 1511,
-        "yearAgo": 1591,
-        "normalYear": 1495
+        "weekAgo": 1538,
+        "twoWeeksAgo": 1555,
+        "monthAgo": 1514,
+        "yearAgo": 1602,
+        "normalYear": 1547
       }
     },
     {
@@ -2200,7 +500,7 @@
         "twoWeeksAgo": null,
         "monthAgo": null,
         "yearAgo": null,
-        "normalYear": 8208
+        "normalYear": 8312
       }
     },
     {
@@ -2214,13 +514,13 @@
           "unit": "kg"
         }
       },
-      "price": 5185,
+      "price": 4969,
       "baseline": {
-        "weekAgo": 5017,
-        "twoWeeksAgo": 5121,
-        "monthAgo": 5351,
-        "yearAgo": 5619,
-        "normalYear": 5469
+        "weekAgo": 5150,
+        "twoWeeksAgo": 5056,
+        "monthAgo": 5088,
+        "yearAgo": 5653,
+        "normalYear": 5548
       }
     },
     {
@@ -2234,13 +534,13 @@
           "unit": "구"
         }
       },
-      "price": 4058,
+      "price": 4009,
       "baseline": {
-        "weekAgo": 4067,
-        "twoWeeksAgo": 4007,
-        "monthAgo": 4061,
-        "yearAgo": 3792,
-        "normalYear": 3521
+        "weekAgo": 4064,
+        "twoWeeksAgo": 4064,
+        "monthAgo": 4038,
+        "yearAgo": 3831,
+        "normalYear": 3532
       }
     },
     {
@@ -2256,11 +556,11 @@
       },
       "price": 6918,
       "baseline": {
-        "weekAgo": 6993,
+        "weekAgo": 7038,
         "twoWeeksAgo": 6955,
-        "monthAgo": 7243,
-        "yearAgo": 7041,
-        "normalYear": 6684
+        "monthAgo": 7068,
+        "yearAgo": 7010,
+        "normalYear": 6659
       }
     },
     {
@@ -2274,953 +574,13 @@
           "unit": "L"
         }
       },
-      "price": 2929,
+      "price": 2928,
       "baseline": {
-        "weekAgo": 2933,
-        "twoWeeksAgo": 2930,
-        "monthAgo": 2971,
-        "yearAgo": 2900,
-        "normalYear": 2945
-      }
-    },
-    {
-      "itemName": "고등어",
-      "kindName": "국산(염장)(1손)",
-      "rank": "-",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "손"
-        }
-      },
-      "price": 5048,
-      "baseline": {
-        "weekAgo": 5339,
-        "twoWeeksAgo": null,
-        "monthAgo": 5936,
-        "yearAgo": 6420,
-        "normalYear": 5815
-      }
-    },
-    {
-      "itemName": "고등어",
-      "kindName": "국산(냉장)(1마리)",
-      "rank": "大",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": 4736,
-      "baseline": {
-        "weekAgo": 4352,
-        "twoWeeksAgo": null,
-        "monthAgo": 4541,
-        "yearAgo": 4141,
-        "normalYear": 4262
-      }
-    },
-    {
-      "itemName": "고등어",
-      "kindName": "수입(염장)(1손)",
-      "rank": "大",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "손"
-        }
-      },
-      "price": 11731,
-      "baseline": {
-        "weekAgo": 11731,
-        "twoWeeksAgo": null,
-        "monthAgo": 11801,
-        "yearAgo": 10340,
-        "normalYear": 8617
-      }
-    },
-    {
-      "itemName": "꽁치",
-      "kindName": "냉동(수입)(5마리)",
-      "rank": "-",
-      "unit": {
-        "quantity": 5,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": 7901,
-      "baseline": {
-        "weekAgo": 7810,
-        "twoWeeksAgo": null,
-        "monthAgo": 7676,
-        "yearAgo": 7015,
-        "normalYear": 6854
-      }
-    },
-    {
-      "itemName": "갈치",
-      "kindName": "국산(냉장)(1마리)",
-      "rank": "大",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": 13705,
-      "baseline": {
-        "weekAgo": 13168,
-        "twoWeeksAgo": null,
-        "monthAgo": 12047,
-        "yearAgo": 12678,
-        "normalYear": 13107
-      }
-    },
-    {
-      "itemName": "갈치",
-      "kindName": "국산(냉장)(1마리)",
-      "rank": "中",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": 8057,
-      "baseline": {
-        "weekAgo": 7867,
-        "twoWeeksAgo": null,
-        "monthAgo": 6898,
-        "yearAgo": 7204,
-        "normalYear": 6996
-      }
-    },
-    {
-      "itemName": "갈치",
-      "kindName": "국산(냉장)(1마리)",
-      "rank": "小",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": 4927,
-      "baseline": {
-        "weekAgo": 4677,
-        "twoWeeksAgo": null,
-        "monthAgo": 4404,
-        "yearAgo": 4052,
-        "normalYear": 4029
-      }
-    },
-    {
-      "itemName": "갈치",
-      "kindName": "국산(냉동)(1마리)",
-      "rank": "中",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": 5545,
-      "baseline": {
-        "weekAgo": 5533,
-        "twoWeeksAgo": null,
-        "monthAgo": 5076,
-        "yearAgo": 5116,
-        "normalYear": 4934
-      }
-    },
-    {
-      "itemName": "조기",
-      "kindName": "참조기(신선 냉장)(1마리)",
-      "rank": "中",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": 1781,
-      "baseline": {
-        "weekAgo": 1831,
-        "twoWeeksAgo": null,
-        "monthAgo": 1605,
-        "yearAgo": 1575,
-        "normalYear": 1575
-      }
-    },
-    {
-      "itemName": "조기",
-      "kindName": "참조기(신선 냉장)(1마리)",
-      "rank": "小",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": 1308,
-      "baseline": {
-        "weekAgo": 1347,
-        "twoWeeksAgo": null,
-        "monthAgo": 1205,
-        "yearAgo": 1221,
-        "normalYear": 1251
-      }
-    },
-    {
-      "itemName": "조기",
-      "kindName": "참조기(냉동)(1마리)",
-      "rank": "中",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": 1750,
-      "baseline": {
-        "weekAgo": 1737,
-        "twoWeeksAgo": null,
-        "monthAgo": 1706,
-        "yearAgo": 2256,
-        "normalYear": 1693
-      }
-    },
-    {
-      "itemName": "조기",
-      "kindName": "참조기(냉동)(1마리)",
-      "rank": "小",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": null,
-      "baseline": {
-        "weekAgo": 1223,
-        "twoWeeksAgo": null,
-        "monthAgo": 1489,
-        "yearAgo": 1192,
-        "normalYear": 1243
-      }
-    },
-    {
-      "itemName": "조기",
-      "kindName": "굴비(1마리)",
-      "rank": "中",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": 2482,
-      "baseline": {
-        "weekAgo": 2926,
-        "twoWeeksAgo": null,
-        "monthAgo": 3112,
-        "yearAgo": 2371,
-        "normalYear": 2628
-      }
-    },
-    {
-      "itemName": "명태",
-      "kindName": "냉동(원양수입통합)(1마리)",
-      "rank": "大",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": 3721,
-      "baseline": {
-        "weekAgo": 3893,
-        "twoWeeksAgo": null,
-        "monthAgo": 4065,
-        "yearAgo": 4036,
-        "normalYear": 3802
-      }
-    },
-    {
-      "itemName": "명태",
-      "kindName": "냉동(원양수입통합)(1마리)",
-      "rank": "中",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": null,
-      "baseline": {
-        "weekAgo": 2779,
-        "twoWeeksAgo": null,
-        "monthAgo": 3062,
-        "yearAgo": 2768,
-        "normalYear": 2768
-      }
-    },
-    {
-      "itemName": "명태",
-      "kindName": "절단가공(1kg)",
-      "rank": "中",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 6525,
-      "baseline": {
-        "weekAgo": 6505,
-        "twoWeeksAgo": null,
-        "monthAgo": 7113,
-        "yearAgo": 7322,
-        "normalYear": 8578
-      }
-    },
-    {
-      "itemName": "삼치",
-      "kindName": "국산(냉장)(1마리)",
-      "rank": "大",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": 7766,
-      "baseline": {
-        "weekAgo": 7528,
-        "twoWeeksAgo": null,
-        "monthAgo": 6716,
-        "yearAgo": 7796,
-        "normalYear": 7796
-      }
-    },
-    {
-      "itemName": "물오징어",
-      "kindName": "연근해(냉장)(1마리)",
-      "rank": "大",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": 8105,
-      "baseline": {
-        "weekAgo": 8432,
-        "twoWeeksAgo": null,
-        "monthAgo": null,
-        "yearAgo": 8446,
-        "normalYear": 8172
-      }
-    },
-    {
-      "itemName": "물오징어",
-      "kindName": "연근해(냉장)(1마리)",
-      "rank": "中",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": null,
-      "baseline": {
-        "weekAgo": 7487,
-        "twoWeeksAgo": null,
-        "monthAgo": null,
-        "yearAgo": null,
-        "normalYear": null
-      }
-    },
-    {
-      "itemName": "물오징어",
-      "kindName": "연근해(냉동)(1마리)",
-      "rank": "大",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": 6266,
-      "baseline": {
-        "weekAgo": 6487,
-        "twoWeeksAgo": null,
-        "monthAgo": 5491,
-        "yearAgo": 5546,
-        "normalYear": 5367
-      }
-    },
-    {
-      "itemName": "물오징어",
-      "kindName": "연근해(냉동)(1마리)",
-      "rank": "中",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": 4984,
-      "baseline": {
-        "weekAgo": 5095,
-        "twoWeeksAgo": null,
-        "monthAgo": 3785,
-        "yearAgo": null,
-        "normalYear": null
-      }
-    },
-    {
-      "itemName": "물오징어",
-      "kindName": "원양(냉동)(1마리)",
-      "rank": "中",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": 5459,
-      "baseline": {
-        "weekAgo": 5446,
-        "twoWeeksAgo": null,
-        "monthAgo": 5194,
-        "yearAgo": 4457,
-        "normalYear": 4604
-      }
-    },
-    {
-      "itemName": "물오징어",
-      "kindName": "원양(냉동)(1마리)",
-      "rank": "小",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": 3690,
-      "baseline": {
-        "weekAgo": 3506,
-        "twoWeeksAgo": null,
-        "monthAgo": 3497,
-        "yearAgo": 3193,
-        "normalYear": 3117
-      }
-    },
-    {
-      "itemName": "마른멸치",
-      "kindName": "마른멸치(100g)",
-      "rank": "대멸",
-      "unit": {
-        "quantity": 100,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 2533,
-      "baseline": {
-        "weekAgo": 2525,
-        "twoWeeksAgo": null,
-        "monthAgo": 2366,
-        "yearAgo": 2322,
-        "normalYear": 2334
-      }
-    },
-    {
-      "itemName": "마른멸치",
-      "kindName": "마른멸치(100g)",
-      "rank": "중멸",
-      "unit": {
-        "quantity": 100,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 2627,
-      "baseline": {
-        "weekAgo": 2954,
-        "twoWeeksAgo": null,
-        "monthAgo": 2369,
-        "yearAgo": 2873,
-        "normalYear": 2920
-      }
-    },
-    {
-      "itemName": "마른멸치",
-      "kindName": "마른멸치(100g)",
-      "rank": "세멸",
-      "unit": {
-        "quantity": 100,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 3547,
-      "baseline": {
-        "weekAgo": 3579,
-        "twoWeeksAgo": null,
-        "monthAgo": 3278,
-        "yearAgo": 3020,
-        "normalYear": 3144
-      }
-    },
-    {
-      "itemName": "마른오징어",
-      "kindName": "마른오징어(10마리)",
-      "rank": "-",
-      "unit": {
-        "quantity": 10,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": 84088,
-      "baseline": {
-        "weekAgo": 84088,
-        "twoWeeksAgo": null,
-        "monthAgo": 76612,
-        "yearAgo": 76018,
-        "normalYear": 73594
-      }
-    },
-    {
-      "itemName": "김",
-      "kindName": "마른김(10장)",
-      "rank": "-",
-      "unit": {
-        "quantity": 10,
-        "measure": {
-          "kind": "count",
-          "unit": "장"
-        }
-      },
-      "price": 1438,
-      "baseline": {
-        "weekAgo": 1438,
-        "twoWeeksAgo": null,
-        "monthAgo": 1426,
-        "yearAgo": 1374,
-        "normalYear": 1266
-      }
-    },
-    {
-      "itemName": "김",
-      "kindName": "구운김(10장)",
-      "rank": "-",
-      "unit": {
-        "quantity": 10,
-        "measure": {
-          "kind": "count",
-          "unit": "장"
-        }
-      },
-      "price": 2062,
-      "baseline": {
-        "weekAgo": 2061,
-        "twoWeeksAgo": null,
-        "monthAgo": 2075,
-        "yearAgo": 2103,
-        "normalYear": 1960
-      }
-    },
-    {
-      "itemName": "마른미역",
-      "kindName": "마른미역(100g)",
-      "rank": "-",
-      "unit": {
-        "quantity": 100,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 3109,
-      "baseline": {
-        "weekAgo": 3109,
-        "twoWeeksAgo": null,
-        "monthAgo": 3004,
-        "yearAgo": 3050,
-        "normalYear": 3154
-      }
-    },
-    {
-      "itemName": "굴",
-      "kindName": "국산(냉장)(1kg)",
-      "rank": "-",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 21068,
-      "baseline": {
-        "weekAgo": 24915,
-        "twoWeeksAgo": null,
-        "monthAgo": 20560,
-        "yearAgo": 23615,
-        "normalYear": 25531
-      }
-    },
-    {
-      "itemName": "수입조기",
-      "kindName": "부세수입(냉동)(1마리)",
-      "rank": "-",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": 4634,
-      "baseline": {
-        "weekAgo": 4760,
-        "twoWeeksAgo": null,
-        "monthAgo": 4759,
-        "yearAgo": 4573,
-        "normalYear": 4089
-      }
-    },
-    {
-      "itemName": "새우젓",
-      "kindName": "새우젓(1kg)",
-      "rank": "-",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 22023,
-      "baseline": {
-        "weekAgo": 21225,
-        "twoWeeksAgo": null,
-        "monthAgo": 18766,
-        "yearAgo": 14449,
-        "normalYear": 14757
-      }
-    },
-    {
-      "itemName": "멸치액젓",
-      "kindName": "멸치액젓(1kg)",
-      "rank": "-",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 5848,
-      "baseline": {
-        "weekAgo": 5861,
-        "twoWeeksAgo": null,
-        "monthAgo": 5555,
-        "yearAgo": 5728,
-        "normalYear": 5464
-      }
-    },
-    {
-      "itemName": "천일염",
-      "kindName": "천일염(5kg)",
-      "rank": "-",
-      "unit": {
-        "quantity": 5,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 11050,
-      "baseline": {
-        "weekAgo": 11099,
-        "twoWeeksAgo": null,
-        "monthAgo": 10655,
-        "yearAgo": 9955,
-        "normalYear": 10785
-      }
-    },
-    {
-      "itemName": "전복",
-      "kindName": "국산(냉장)(5마리)",
-      "rank": "-",
-      "unit": {
-        "quantity": 5,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": 12116,
-      "baseline": {
-        "weekAgo": 13183,
-        "twoWeeksAgo": null,
-        "monthAgo": 12111,
-        "yearAgo": 10967,
-        "normalYear": 12458
-      }
-    },
-    {
-      "itemName": "새우",
-      "kindName": "흰다리새우(수입냉동)(10마리)",
-      "rank": "-",
-      "unit": {
-        "quantity": 10,
-        "measure": {
-          "kind": "count",
-          "unit": "마리"
-        }
-      },
-      "price": 5384,
-      "baseline": {
-        "weekAgo": 5446,
-        "twoWeeksAgo": null,
-        "monthAgo": 4956,
-        "yearAgo": 5209,
-        "normalYear": 4901
-      }
-    },
-    {
-      "itemName": "꽃게",
-      "kindName": "냉동(1kg)",
-      "rank": "-",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 17465,
-      "baseline": {
-        "weekAgo": 15900,
-        "twoWeeksAgo": null,
-        "monthAgo": 15127,
-        "yearAgo": 25782,
-        "normalYear": 25782
-      }
-    },
-    {
-      "itemName": "홍합",
-      "kindName": "깐홍합(국산냉장)(100g)",
-      "rank": "-",
-      "unit": {
-        "quantity": 100,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 2904,
-      "baseline": {
-        "weekAgo": 2911,
-        "twoWeeksAgo": null,
-        "monthAgo": 2867,
-        "yearAgo": 3131,
-        "normalYear": 2996
-      }
-    },
-    {
-      "itemName": "홍합",
-      "kindName": "안깐홍합(국산냉장)(1kg)",
-      "rank": "-",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 3727,
-      "baseline": {
-        "weekAgo": 3737,
-        "twoWeeksAgo": null,
-        "monthAgo": 3604,
-        "yearAgo": 3866,
-        "normalYear": 4184
-      }
-    },
-    {
-      "itemName": "가리비",
-      "kindName": "해만(홍)가리비(국산냉장)(1kg)",
-      "rank": "-",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 7996,
-      "baseline": {
-        "weekAgo": 7851,
-        "twoWeeksAgo": null,
-        "monthAgo": 7114,
-        "yearAgo": 6576,
-        "normalYear": 7349
-      }
-    },
-    {
-      "itemName": "건다시마",
-      "kindName": "완도산(100g)",
-      "rank": "-",
-      "unit": {
-        "quantity": 100,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 3242,
-      "baseline": {
-        "weekAgo": 3242,
-        "twoWeeksAgo": null,
-        "monthAgo": 3167,
-        "yearAgo": 3190,
-        "normalYear": 3475
-      }
-    },
-    {
-      "itemName": "바지락",
-      "kindName": "냉장(1kg)",
-      "rank": "-",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 9259,
-      "baseline": {
-        "weekAgo": 10237,
-        "twoWeeksAgo": null,
-        "monthAgo": 10307,
-        "yearAgo": 10880,
-        "normalYear": 10880
-      }
-    },
-    {
-      "itemName": "고등어필렛",
-      "kindName": "수입(1kg)",
-      "rank": "-",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 21085,
-      "baseline": {
-        "weekAgo": 24311,
-        "twoWeeksAgo": null,
-        "monthAgo": 24407,
-        "yearAgo": 20412,
-        "normalYear": 20412
-      }
-    },
-    {
-      "itemName": "고등어필렛",
-      "kindName": "국산(1kg)",
-      "rank": "-",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 18118,
-      "baseline": {
-        "weekAgo": 16538,
-        "twoWeeksAgo": null,
-        "monthAgo": 16142,
-        "yearAgo": 21222,
-        "normalYear": 21222
-      }
-    },
-    {
-      "itemName": "낙지",
-      "kindName": "수입(냉동)(100g)",
-      "rank": "-",
-      "unit": {
-        "quantity": 100,
-        "measure": {
-          "kind": "weight",
-          "unit": "g"
-        }
-      },
-      "price": 2088,
-      "baseline": {
-        "weekAgo": 2340,
-        "twoWeeksAgo": null,
-        "monthAgo": 2070,
-        "yearAgo": null,
-        "normalYear": null
-      }
-    },
-    {
-      "itemName": "꼬막",
-      "kindName": "국산(새꼬막)(1kg)",
-      "rank": "-",
-      "unit": {
-        "quantity": 1,
-        "measure": {
-          "kind": "weight",
-          "unit": "kg"
-        }
-      },
-      "price": 8373,
-      "baseline": {
-        "weekAgo": 8957,
-        "twoWeeksAgo": null,
-        "monthAgo": 8422,
-        "yearAgo": null,
-        "normalYear": null
+        "weekAgo": 2932,
+        "twoWeeksAgo": 2933,
+        "monthAgo": 2972,
+        "yearAgo": 2902,
+        "normalYear": 2959
       }
     }
   ]
